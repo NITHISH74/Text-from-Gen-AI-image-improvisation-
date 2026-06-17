@@ -1,87 +1,392 @@
-# 🧠 TAGAN: Text-Aware Generative Adversarial Network
-Multimodal AI System for Text-Aware Image Generation and Enhancement
+# TAGAN - AI Visual Text QA and Auto-Fix
 
-## 📌 Overview
-TAGAN is a cutting-edge multimodal AI pipeline designed to generate, detect, understand, correct, and enhance text within images. The system intelligently processes AI-generated images containing textual content and ensures both visual fidelity and linguistic accuracy. This is achieved through a multi-layer architecture combining GANs, OCR, ML, and NLP.
+> AI-generated images still fail badly at text. TAGAN checks, validates, repairs, and re-inserts text in generated visuals — automatically.
 
-🚀 Key Features
-🎨 AI Image Generation using a generative model.
+![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat-square)
+![License](https://img.shields.io/badge/License-GPL--3.0-green?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 
-🔍 Text Detection & Classification using a custom-trained ML classifier.
+---
+TAGAN is a general-purpose system for checking and fixing text inside generated images.
 
-📖 OCR & Text Extraction based on the ICDAR dataset.
+AI-generated visuals are used in posters, banners, educational graphics, event images, product visuals, UI mockups, social posts, and many other assets. These images often look good visually, but the text inside them can be wrong, missing, distorted, or hard to read.
 
-🧠 Text Correction & Rephrasing using transformer models.
+TAGAN helps solve that problem by analyzing the image, comparing visible text with the prompt, detecting issues, planning fixes, and generating a corrected image.
 
-🧼 Text Removal from images while preserving background.
+---
 
-✍️ Text Reinsertion using matched font, size, and color.
+## The Problem
 
-🛠️ Image Enhancement: Sharpening, denoising, and detail preservation.
+AI image generators are still weak at reliable text.
 
-## 🧩 System Architecture
+| Common issue | Why it matters |
+| --- | --- |
+| Misspelled text | Makes the image look unprofessional |
+| Missing expected words | The output no longer matches the prompt |
+| Wrong dates, titles, labels, or prices | Important information becomes incorrect |
+| Tiny or low-contrast text | Viewers cannot read the image clearly |
+| Crowded layouts | The final asset becomes hard to understand |
+| Manual review | Checking every generated image takes time |
+
+---
+
+## How TAGAN Helps
+
+TAGAN acts like a quality layer for generated images.
+
+```text
+Generated Image + Prompt
+        |
+        v
+OCR + Text QA + Visual Understanding
+        |
+        v
+Issue Detection + Scoring
+        |
+        v
+Auto-Fix Planning
+        |
+        v
+Text Removal + Text Reinsertion
+        |
+        v
+Final Validation + Fixed Image
 ```
-1. Text Prompt → Image Generation (GAN)
-2. Text Detection → (ML Classifier)
-3. OCR → Text Extraction (ICDAR)
-4. Transformer → Text Understanding & Correction
-5. Image Cleanup → Text Removal
-6. Image Editing → Overlay Corrected Text
-7. Final Output → Enhanced Image
+
+---
+
+## Main Capabilities
+
+### 1. Text QA
+
+TAGAN extracts and checks visible text.
+
+- Detects spelling mistakes
+- Finds missing expected text
+- Finds irrelevant or mismatched text
+- Flags unreadable text
+- Scores text accuracy and readability
+
+### 2. Prompt Alignment
+
+TAGAN compares the image text with the original prompt.
+
+- Checks whether requested text appears in the image
+- Detects when generated text has changed meaning
+- Helps restore prompt-aligned copy during auto-fix
+
+### 3. Optional Content Rules
+
+TAGAN can also validate images against a custom rules file.
+
+This is optional. It can be used for any structured content requirement, such as:
+
+- Required labels
+- Forbidden words
+- Required disclaimer text
+- Date or price format checks
+- Approved text lists
+- Allowed color palettes
+
+### 4. VLM-Assisted Understanding
+
+When available, TAGAN can use a visual-language model layer for additional image understanding.
+
+- Scene analysis
+- Object checks
+- Layout checks
+- OCR fallback support
+
+### 5. Auto-Fix Engine
+
+TAGAN can create a corrected image.
+
+- Plans fixes from detected issues
+- Removes incorrect text regions
+- Repairs expected text
+- Reinserts corrected text
+- Chooses placement, font size, color, and alignment
+- Runs final validation after fixing
+
+---
+
+## Output
+
+`tagan.fix(...)` returns a fixed image and a structured report.
+
+```json
+{
+  "original_score": 72,
+  "fixed_score": 88,
+  "issues_found": [],
+  "fixes_applied": [],
+  "confidence": 0.82,
+  "fixed_image": ".tagan_outputs/poster_tagan_fixed.png",
+  "report": {
+    "phase_1_report": {},
+    "phase_2_report": {},
+    "vlm_analysis": {},
+    "phase_4_report": {},
+    "final_validation": {}
+  }
+}
 ```
-## 🗂️ Dataset
-* ICDAR 2013/2015: Used for OCR training and evaluation.
 
-* Custom Dataset: Contains mixed real/generated images with and without text.
+---
 
-## 📁 Folder Structure:
+## Installation
 
+### 1. Clone the repository
+
+```bash
+git clone <your-repo-url>
+cd Text-from-Gen-AI-image-improvisation-
 ```
-├── training_images/
-│   └── mixed images (text + no_text)
-├── test_images/
-│   └── mixed test data
+
+### 2. Create a virtual environment
+
+Windows:
+
+```bash
+py -3.12 -m venv .venv
+.venv\Scripts\activate
 ```
-## ⚙️ Technologies Used
-* GANs (for image generation)
-* Scikit-learn / XGBoost (for text/no-text classification)
-* Tesseract / EasyOCR (for OCR)
-* Transformers (Hugging Face) (for text correction)
-* OpenCV / PIL / Diffusion Models (for text removal and reinsertion)
-* PyTorch / TensorFlow (for model development)
 
-## 🧪 Evaluation Metrics
-* OCR Accuracy (WER/CER)
-* Image Quality (PSNR, SSIM)
-* BLEU Score (for text correction)
-* Expert Visual Validation
+macOS/Linux:
 
-## 🔐 Security & Robustness
-* Noise filtering and adversarial robustness for real-world applications.
-* Handles low-resolution, distorted, or noisy text images effectively.
-
-## 📽️ Demo
-
-
-##🧑‍💻 How to Run
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
 ```
-# Clone the repo
-git clone https://github.com/yourusername/TAGAN.git
-cd TAGAN
 
-# Install requirements
+### 3. Install dependencies
+
+```bash
 pip install -r requirements.txt
-
-# Run the main pipeline
-python main.py --image_path sample_images/ --prompt "Your image prompt here"
 ```
-##💡 Future Work
-* Integration with real-time video stream.
-* Font/style transfer for dynamic text matching.
-* Deployment as an interactive web app.
 
-## 🤝 Contributions
-Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to change.
+EasyOCR may download OCR model files on first use.
 
-## 📜 License
-MIT License. See LICENSE for more information.
+---
+
+## Quick Start
+
+### Analyze an image
+
+```python
+from tagan import analyze_creative
+
+report = analyze_creative(
+    image_path="poster.png",
+    prompt='Poster with headline "50% OFF Sale Ends June 30"',
+)
+
+print(report["status"])
+print(report["scores"])
+print(report["issues"])
+```
+
+### Fix an image
+
+```python
+import tagan
+
+result = tagan.fix(
+    image="poster.png",
+    prompt='Poster with headline "50% OFF Sale Ends June 30"',
+)
+
+print(result["fixed_image"])
+print(result["original_score"])
+print(result["fixed_score"])
+print(result["fixes_applied"])
+```
+
+Fixed images are saved to:
+
+```text
+.tagan_outputs/
+```
+
+You can choose a custom output path:
+
+```python
+result = tagan.fix(
+    image="poster.png",
+    prompt='Poster with headline "50% OFF Sale Ends June 30"',
+    output_path="outputs/poster_fixed.png",
+)
+```
+
+---
+
+## Step-by-Step Workflow
+
+### Step 1. Provide an image
+
+```text
+poster.png
+banner.jpg
+educational_graphic.png
+event_image.webp
+product_visual.jpg
+```
+
+### Step 2. Provide the intended prompt
+
+Quoted expected text works best.
+
+```text
+Poster with headline "Fresh Start" and footer text "Terms apply"
+```
+
+### Step 3. Run analysis
+
+```python
+from tagan import analyze_creative
+
+report = analyze_creative(
+    "poster.png",
+    'Poster with headline "Fresh Start" and footer text "Terms apply"',
+)
+```
+
+Useful fields:
+
+```python
+report["extracted_text"]
+report["issues"]
+report["suggestions"]
+report["scores"]
+```
+
+### Step 4. Run auto-fix
+
+```python
+import tagan
+
+result = tagan.fix(
+    image="poster.png",
+    prompt='Poster with headline "Fresh Start" and footer text "Terms apply"',
+)
+```
+
+Useful fields:
+
+```python
+result["fixed_image"]
+result["fixes_applied"]
+result["report"]["final_validation"]
+```
+
+---
+
+## Using Content Rules
+
+Create a `rules.json` file when your image must follow specific text or layout requirements.
+
+```json
+{
+  "approved_text": ["Fresh Start", "Terms apply"],
+  "forbidden_text": ["Wrong Copy", "Placeholder"],
+  "required_text": ["Fresh Start", "Terms apply"],
+  "case_sensitive_terms": ["TAGAN"],
+  "required_disclaimers": [
+    {
+      "text": "Terms apply",
+      "required": true,
+      "allowed_regions": ["footer", "lower_third"],
+      "min_confidence": 0.65,
+      "min_text_height_ratio": 0.015
+    }
+  ],
+  "offer_rules": {
+    "required_fields": ["price", "date"],
+    "allowed_formats": ["$X.XX", "MM/DD/YYYY"]
+  },
+  "date_rules": {
+    "format": "MM/DD/YYYY",
+    "future_only": true
+  }
+}
+```
+
+Use rules during analysis:
+
+```python
+report = analyze_creative(
+    "poster.png",
+    'Poster with headline "Fresh Start"',
+    rules_path="rules.json",
+)
+```
+
+Use rules during auto-fix:
+
+```python
+result = tagan.fix(
+    image="poster.png",
+    prompt='Poster with headline "Fresh Start"',
+    rules_path="rules.json",
+)
+```
+
+---
+
+## Runtime Modes
+
+TAGAN can run in different runtime modes.
+
+| Mode | Description |
+| --- | --- |
+| `core` | CPU-first OCR and rules |
+| `lightweight` | Lightweight VLM-assisted workflow |
+| `advanced` | Advanced VLM-assisted workflow |
+| `auto` | Automatically selects the best available mode |
+
+```python
+from tagan import TAGAN
+
+tagan = TAGAN(mode="auto")
+
+result = tagan.fix(
+    image="poster.png",
+    prompt='Poster with headline "Fresh Start"',
+)
+```
+
+---
+
+## Example Use Cases
+
+- Fix text in AI-generated posters
+- Validate labels in educational graphics
+- Check event titles and dates
+- Review product images with visible text
+- Detect missing required text
+- Correct misspelled visible text
+- Batch-check generated visual assets
+
+---
+
+## Project Structure
+
+```text
+tagan/
+  core/       OCR, text QA, scoring, visual quality
+  policy/     Optional content rules validation
+  vlm/        Visual-language model layer
+  auto_fix/   Auto-fix planner and rendering engine
+  runtime/    Runtime backend selection
+  schemas/    Report schemas
+  utils/      Image helpers
+
+tests/        Unit and integration tests
+examples/     Demo scripts
+```
+
+---
+
+## License
+
+Licensed under [GNU-3.0](LICENSE).

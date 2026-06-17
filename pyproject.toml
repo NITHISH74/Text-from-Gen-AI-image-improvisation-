@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tagan"
+version = "0.3.0"
+description = "Visual text QA and auto-fix for generated images"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-only" }
+authors = [{ name = "TAGAN Contributors" }]
+dependencies = [
+    "easyocr>=1.7.1",
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "Pillow>=10.0.0",
+    "psutil>=7.2.0",
+    "pyspellchecker>=0.8.0",
+]
+
+[project.optional-dependencies]
+vlm = [
+    "accelerate>=1.14.0",
+    "qwen-vl-utils>=0.0.14",
+    "safetensors>=0.8.0",
+    "transformers>=4.51.0",
+]
+gpu = [
+    "accelerate>=1.14.0",
+    "qwen-vl-utils>=0.0.14",
+    "safetensors>=0.8.0",
+    "torch>=2.2.0",
+    "transformers>=4.51.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["tagan*"]

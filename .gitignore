@@ -51,6 +51,17 @@ coverage.xml
 .pytest_cache/
 cover/
 
+# TAGAN generated validation and auto-fix outputs
+.tagan_outputs/
+validation_artifacts/
+phase2_validation_artifacts/
+phase3_real_model_validation_artifacts/
+phase4_validation_artifacts/
+real_world_validation_artifacts/
+real_world_validation_artifacts_smoke/
+real_world_validation_sources/
+tmp_tagan_healthcheck/
+
 # Translations
 *.mo
 *.pot
