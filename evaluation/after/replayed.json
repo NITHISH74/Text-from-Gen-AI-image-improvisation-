@@ -1,0 +1,90 @@
+[
+  {
+    "model": "florence",
+    "id": "5265",
+    "json_parsed": false,
+    "merged_text": [],
+    "layout": {
+      "title_position": "unknown",
+      "text_density": 0.4,
+      "visual_balance": 0.75,
+      "disclaimer_placement": "unknown",
+      "logo_placement": "unknown"
+    },
+    "caption": "The image shows a young man sitting in a meditative pose with his eyes closed and a smile on his face. He is wearing a black tank top and grey pants. Behind him, there is a blue robot with a glowing orb in its hands. The robot is standing on its hind legs and appears to be interacting with the man. The background is a dark blue circle with lightning bolts radiating from it. The overall mood of the image is peaceful and serene."
+  },
+  {
+    "model": "florence",
+    "id": "5266",
+    "json_parsed": false,
+    "merged_text": [
+      "Stronger God"
+    ],
+    "layout": {
+      "title_position": "unknown",
+      "text_density": 0.4,
+      "visual_balance": 0.75,
+      "disclaimer_placement": "unknown",
+      "logo_placement": "unknown"
+    },
+    "caption": "The image is a black and white graphic with the words \"Stronger God\" written in bold, capital letters at the top. Below the text, there is a pair of hands making a heart shape with their fingers. The hands are positioned in a way that they are making the shape of a heart. There are two small hearts on either side of the hands. The background is plain white."
+  },
+  {
+    "model": "florence",
+    "id": "8775",
+    "json_parsed": false,
+    "merged_text": [],
+    "layout": {
+      "title_position": "unknown",
+      "text_density": 0.4,
+      "visual_balance": 0.75,
+      "disclaimer_placement": "unknown",
+      "logo_placement": "unknown"
+    },
+    "caption": "The image is of a red mailbox with the words \"Happy Holidays\" written in white cursive letters on the front. The mailbox is covered in snow and has a small chimney on top. On the front of the mailbox, there are two cartoon dogs, one yellow and one black, with Christmas lights hanging from them. The background is blurred, but it appears to be a snowy landscape with a Christmas tree and colorful lights. The overall mood of the image is festive and cheerful."
+  },
+  {
+    "model": "qwen",
+    "id": "5265",
+    "json_parsed": true,
+    "merged_text": [],
+    "layout": {
+      "title_position": "Not applicable",
+      "text_density": 0.4,
+      "visual_balance": 0.75,
+      "disclaimer_placement": "Not applicable",
+      "logo_placement": "Not applicable"
+    },
+    "caption": "A man meditating with a robotic figure in a glowing blue energy field."
+  },
+  {
+    "model": "qwen",
+    "id": "5266",
+    "json_parsed": true,
+    "merged_text": [
+      "Stronger God"
+    ],
+    "layout": {
+      "title_position": "Top",
+      "text_density": 0.4,
+      "visual_balance": 0.75,
+      "disclaimer_placement": "None",
+      "logo_placement": "None"
+    },
+    "caption": "A heart made of hands with the text 'Stronger God' above it."
+  },
+  {
+    "model": "qwen",
+    "id": "8775",
+    "json_parsed": true,
+    "merged_text": [],
+    "layout": {
+      "title_position": "Not applicable",
+      "text_density": 0.4,
+      "visual_balance": 0.75,
+      "disclaimer_placement": "Not applicable",
+      "logo_placement": "Not applicable"
+    },
+    "caption": "A festive mailbox adorned with holiday decorations and a cheerful greeting."
+  }
+]

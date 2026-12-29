@@ -9,7 +9,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
-from tagan.schemas.report_schema import ExtractedText, Issue, Suggestion
+from tagan.schemas.report_schema import ExtractedText, Issue, IssueSeverity, IssueType, Suggestion
 
 
 EXPECTED_TEXT_PATTERNS = (
@@ -190,8 +190,8 @@ def _best_match(text: str, candidates: list[str]) -> tuple[str | None, float]:
 
 
 def _issue(
-    issue_type: Issue["type"],
-    severity: Issue["severity"],
+    issue_type: IssueType,
+    severity: IssueSeverity,
     message: str,
     evidence: dict[str, Any],
 ) -> Issue:
@@ -203,7 +203,7 @@ def _issue(
     }
 
 
-def _suggestion(issue_type: Suggestion["issue_type"], message: str) -> Suggestion:
+def _suggestion(issue_type: IssueType, message: str) -> Suggestion:
     return {"issue_type": issue_type, "message": message}
 
 
@@ -313,7 +313,7 @@ def validate_creative_text(
         )
 
     if low_confidence and not (no_text_requested and not visible_text):
-        severity: Issue["severity"] = "high" if visible_text else "medium"
+        severity: IssueSeverity = "high" if visible_text else "medium"
         issues.append(
             _issue(
                 "unreadable_text",

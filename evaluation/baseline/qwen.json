@@ -1,0 +1,17 @@
+[
+  {
+    "id": "5265",
+    "output": "```json\n{\n  \"caption\": \"A man meditating with a robotic figure in a glowing blue energy field.\",\n  \"objects\": [\n    {\n      \"name\": \"Man\",\n      \"description\": \"A person in a meditative pose wearing a sleeveless shirt and pants.\"\n    },\n    {\n      \"name\": \"Robot\",\n      \"description\": \"A blue robotic figure with glowing eyes and a central light, surrounded by energy.\"\n    }\n  ],\n  \"scene\": \"A dark background with a glowing blue energy field surrounding the man and the robot.\",\n  \"text_regions\": [\n    {\n      \"content\": \"S\",\n      \"position\": [705, 174],\n      \"confidence\": 0.95\n    }\n  ],\n  \"layout\": {\n    \"title_position\": \"Not applicable\",\n    \"text_density\": \"Low\",\n    \"visual_balance\": \"Asymmetric\",\n    \"disclaimer_placement\": \"Not applicable\",\n    \"logo_placement\": \"Not applicable\"\n  }\n}\n```",
+    "seconds": 105.68
+  },
+  {
+    "id": "5266",
+    "output": "```json\n{\n  \"caption\": \"A heart made of hands with the text 'Stronger God' above it.\",\n  \"objects\": [\n    {\n      \"name\": \"Hands forming a heart\",\n      \"position\": \"Center\",\n      \"type\": \"Symbolic\"\n    }\n  ],\n  \"scene\": \"Abstract\",\n  \"text_regions\": [\n    {\n      \"content\": \"Stronger God\",\n      \"position\": \"Top\",\n      \"confidence\": 100\n    }\n  ],\n  \"layout\": {\n    \"title_position\": \"Top\",\n    \"text_density\": \"Low\",\n    \"visual_balance\": \"Symmetrical\",\n    \"disclaimer_placement\": \"None\",\n    \"logo_placement\": \"None\"\n  }\n}\n```",
+    "seconds": 71.55
+  },
+  {
+    "id": "8775",
+    "output": "```json\n{\n  \"caption\": \"A festive mailbox adorned with holiday decorations and a cheerful greeting.\",\n  \"objects\": [\n    {\n      \"name\": \"Mailbox\",\n      \"description\": \"A red mailbox with a green frame, decorated with holiday lights and a greeting.\"\n    },\n    {\n      \"name\": \"Decorations\",\n      \"description\": \"Holiday lights and ornaments, including a dog and a penguin, attached to the mailbox.\"\n    },\n    {\n      \"name\": \"Background\",\n      \"description\": \"A blurred Christmas tree with colorful lights.\"\n    }\n  ],\n  \"scene\": \"A cozy, festive outdoor setting with a mailbox as the focal point, surrounded by holiday decorations.\",\n  \"text_regions\": [\n    {\n      \"content\": \"Happy Holidays\",\n      \"position\": \"Right side of the mailbox\",\n      \"confidence\": \"High\"\n    }\n  ],\n  \"layout\": {\n    \"title_position\": \"Not applicable\",\n    \"text_density\": \"Low\",\n    \"visual_balance\": \"Balanced\",\n    \"disclaimer_placement\": \"Not applicable\",\n    \"logo_placement\": \"Not applicable\"\n  }\n}\n```",
+    "seconds": 80.38
+  }
+]
