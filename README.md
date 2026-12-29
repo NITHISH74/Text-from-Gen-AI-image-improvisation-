@@ -1,169 +1,83 @@
-# TAGAN - AI Visual Text QA and Auto-Fix
+# TAGAN | Text QA for images
 
-> AI-generated images still fail badly at text. TAGAN checks, validates, repairs, and re-inserts text in generated visuals — automatically.
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](pyproject.toml)
+[![Optional Rust extension](https://img.shields.io/badge/Rust-optional-CE422B)](MIGRATION.md)
+[![GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-2E8555)](LICENSE)
 
-![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat-square)
-![License](https://img.shields.io/badge/License-GPL--3.0-green?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+**Proofread image text before you publish.**
 
----
-TAGAN is a general-purpose system for checking and fixing text inside generated images.
+[Quick start](#get-started) · [Architecture](#architecture) · [App integration](#add-tagan-to-an-existing-python-app)
 
-AI-generated visuals are used in posters, banners, educational graphics, event images, product visuals, UI mockups, social posts, and many other assets. These images often look good visually, but the text inside them can be wrong, missing, distorted, or hard to read.
+## What TAGAN does
 
-TAGAN helps solve that problem by analyzing the image, comparing visible text with the prompt, detecting issues, planning fixes, and generating a corrected image.
+- Reads text embedded in posters, ads, and banners.
+- Compares visible words against the exact copy you provide.
+- Flags missing text and readability issues for review.
+- Can attempt a local repair and check the result before saving it.
+- Returns a structured report for Python apps and batch workflows.
 
----
+## Methodology
 
-## The Problem
+1. **Extract** text, bounding boxes, and confidence scores with OCR.
+2. **Compare** the detected text with quoted prompt copy and optional content rules.
+3. **Evaluate** readability and visual quality, with optional vision-language assistance.
+4. **Repair** selected text regions using local background restoration and text rendering.
+5. **Verify** the edited image and roll back changes that fail the checks.
 
-AI image generators are still weak at reliable text.
+## Tech stack
 
-| Common issue | Why it matters |
+| Tool | Role |
 | --- | --- |
-| Misspelled text | Makes the image look unprofessional |
-| Missing expected words | The output no longer matches the prompt |
-| Wrong dates, titles, labels, or prices | Important information becomes incorrect |
-| Tiny or low-contrast text | Viewers cannot read the image clearly |
-| Crowded layouts | The final asset becomes hard to understand |
-| Manual review | Checking every generated image takes time |
+| Python | Public library API and pipeline orchestration |
+| EasyOCR | Text recognition and bounding boxes |
+| OpenCV and Pillow | Image processing, local restoration, and text rendering |
+| PyTorch and Transformers | Optional Florence-2 and Qwen vision-language inference |
+| Rust and PyO3 | Optional native extension for color-palette checks |
 
----
+## Architecture
 
-## How TAGAN Helps
+~~~text
+Image + expected copy -> OCR -> QA and optional rules -> Structured report
+                                  |
+                                  +-> Optional repair -> Recheck -> Output image
+~~~
 
-TAGAN acts like a quality layer for generated images.
+| Module | Responsibility |
+| --- | --- |
+| [Client](tagan/client.py) | Entry point for analysis and repair |
+| [Core](tagan/core) | OCR, readability checks, and scoring |
+| [Policy](tagan/policy) | Required copy and other configurable rules |
+| [VLM](tagan/vlm) | Optional image understanding and OCR assistance |
+| [Auto-fix](tagan/auto_fix) | Repair planning, rendering, and rollback |
 
-```text
-Generated Image + Prompt
-        |
-        v
-OCR + Text QA + Visual Understanding
-        |
-        v
-Issue Detection + Scoring
-        |
-        v
-Auto-Fix Planning
-        |
-        v
-Text Removal + Text Reinsertion
-        |
-        v
-Final Validation + Fixed Image
-```
-
----
-
-## Main Capabilities
-
-### 1. Text QA
-
-TAGAN extracts and checks visible text.
-
-- Detects spelling mistakes
-- Finds missing expected text
-- Finds irrelevant or mismatched text
-- Flags unreadable text
-- Scores text accuracy and readability
-
-### 2. Prompt Alignment
-
-TAGAN compares the image text with the original prompt.
-
-- Checks whether requested text appears in the image
-- Detects when generated text has changed meaning
-- Helps restore prompt-aligned copy during auto-fix
-
-### 3. Optional Content Rules
-
-TAGAN can also validate images against a custom rules file.
-
-This is optional. It can be used for any structured content requirement, such as:
-
-- Required labels
-- Forbidden words
-- Required disclaimer text
-- Date or price format checks
-- Approved text lists
-- Allowed color palettes
-
-### 4. VLM-Assisted Understanding
-
-When available, TAGAN can use a visual-language model layer for additional image understanding.
-
-- Scene analysis
-- Object checks
-- Layout checks
-- OCR fallback support
-
-### 5. Auto-Fix Engine
-
-TAGAN can create a corrected image.
-
-- Plans fixes from detected issues
-- Removes incorrect text regions
-- Repairs expected text
-- Reinserts corrected text
-- Chooses placement, font size, color, and alignment
-- Runs final validation after fixing
-
----
-
-## Output
-
-`tagan.fix(...)` returns a fixed image and a structured report.
-
-```json
-{
-  "original_score": 72,
-  "fixed_score": 88,
-  "issues_found": [],
-  "fixes_applied": [],
-  "confidence": 0.82,
-  "fixed_image": ".tagan_outputs/poster_tagan_fixed.png",
-  "report": {
-    "phase_1_report": {},
-    "phase_2_report": {},
-    "vlm_analysis": {},
-    "phase_4_report": {},
-    "final_validation": {}
-  }
-}
-```
-
----
-
-## Installation
+## Get started
 
 ### 1. Clone the repository
 
-```bash
-git clone <your-repo-url>
+```sh
+git clone https://github.com/NITHISH74/Text-from-Gen-AI-image-improvisation-.git
 cd Text-from-Gen-AI-image-improvisation-
 ```
 
-### 2. Create a virtual environment
+### 2. Create an environment and install TAGAN
 
-Windows:
+Use Python 3.12. On Windows PowerShell run
 
-```bash
+```powershell
 py -3.12 -m venv .venv
-.venv\Scripts\activate
+.venv\Scripts\python.exe -m pip install .
 ```
 
-macOS/Linux:
+On macOS or Linux run
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install .
 ```
 
-### 3. Install dependencies
+EasyOCR may download model weights the first time you analyze an image.
 
-```bash
-pip install -r requirements.txt
-```
+### 3. Check your first image
 
 EasyOCR may download OCR model files on first use.
 
