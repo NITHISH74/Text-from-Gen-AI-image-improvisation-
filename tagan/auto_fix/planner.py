@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 from tagan.auto_fix.schemas import FixCategory, FixPlan, PlannedFix
-from tagan.auto_fix.text_utils import best_text_match, infer_prompt_copy, text_present
+from tagan.auto_fix.text_utils import best_text_match, copy_key, infer_prompt_copy, text_present
 
 
 PHASE_1_CATEGORIES: dict[str, FixCategory] = {
@@ -153,11 +153,19 @@ class AutoFixPlanner:
         bbox = _bbox_for_text(detected, visible_entries)
         replacement = ""
 
-        if issue_type in {"required_disclaimer_missing", "disclaimer_placement_invalid", "disclaimer_legibility_issue"}:
-            replacement = _required_disclaimer(content_rules) or str(evidence.get("required_text", "")).strip()
+        if issue_type in {
+            "required_disclaimer_missing",
+            "disclaimer_placement_invalid",
+            "disclaimer_legibility_issue",
+        }:
+            replacement = (
+                _required_disclaimer(content_rules) or str(evidence.get("required_text", "")).strip()
+            )
             return self._planned_from_issue(issue, category, "insert_text", replacement, bbox)
         if issue_type in {"forbidden_term", "required_name_spelling", "required_name_missing"}:
-            replacement = _required_name(content_rules) or str(evidence.get("expected_name") or "").strip()
+            replacement = (
+                _required_name(content_rules) or str(evidence.get("expected_name") or "").strip()
+            )
             return self._planned_from_issue(issue, category, "policy_correct", replacement, bbox)
         if issue_type.startswith("offer_"):
             replacement = _offer_replacement(issue_type, evidence)
@@ -214,20 +222,24 @@ class AutoFixPlanner:
         return fix
 
     def _dedupe_plan(self, fixes: list[PlannedFix]) -> list[PlannedFix]:
-        seen: set[tuple[str, str, str, str]] = set()
-        deduped: list[PlannedFix] = []
-        priority = {"remove_text": 0, "replace_text": 1, "policy_correct": 2, "insert_text": 3, "layout_adjust": 4}
-        for fix in sorted(fixes, key=lambda item: priority.get(item["action"], 9)):
-            key = (
-                fix["action"],
-                str(fix.get("replacement_text", "")),
-                str(fix.get("target_text", "")),
-                str(fix.get("evidence", {}).get("detected_text", "")),
-            )
-            if key in seen:
-                continue
-            seen.add(key)
-            deduped.append(fix)
+        seen = set()
+        deduped = []
+        priority = {
+            "policy_correct": 0,
+            "replace_text": 1,
+            "insert_text": 2,
+            "remove_text": 3,
+            "layout_adjust": 4,
+        }
+        for fix in sorted(fixes, key=lambda item: (not item.get("bbox"), priority[item["action"]])):
+            target = copy_key(fix.get("replacement_text") or fix.get("target_text", ""))
+            if target and fix["action"] in {"replace_text", "policy_correct", "insert_text"}:
+                key = ("write", target)
+            else:
+                key = (fix["action"], fix["issue_type"], str(fix.get("bbox")), target)
+            if key not in seen:
+                seen.add(key)
+                deduped.append(fix)
         return deduped
 
 

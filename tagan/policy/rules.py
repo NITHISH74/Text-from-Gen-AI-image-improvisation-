@@ -127,6 +127,10 @@ def _disclaimer_rules(value: Any) -> tuple[set[str], tuple[DisclaimerRule, ...]]
     return texts, tuple(rules)
 
 
+def _number(value: Any, default: float) -> float:
+    return default if value is None or value == "" else float(value)
+
+
 def load_content_rules(path: str) -> ContentRules:
     """Load a Phase 2 content-rules JSON file."""
 
@@ -159,8 +163,8 @@ def load_content_rules(path: str) -> ContentRules:
         allowed_colors=allowed_colors,
         allowed_color_rgb=allowed_color_rgb,
         color_mode=color_mode,
-        color_tolerance=float(data.get("color_tolerance", default_tolerance) or default_tolerance),
-        max_non_allowed_color_ratio=float(data.get("max_non_allowed_color_ratio", 0.25) or 0.25),
+        color_tolerance=_number(data.get("color_tolerance"), default_tolerance),
+        max_non_allowed_color_ratio=_number(data.get("max_non_allowed_color_ratio"), 0.25),
         neutral_colors_allowed=bool(data.get("neutral_colors_allowed", True)),
         offer_rules=OfferRules(
             required_fields={normalize_term(item) for item in _strings(offer_data.get("required_fields"))},

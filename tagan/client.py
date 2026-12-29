@@ -19,7 +19,11 @@ class TAGAN:
         mode: BackendMode = "auto",
         *,
         capabilities: SystemCapabilityReport | None = None,
+        languages: list[str] | None = None,
+        small_text: bool = False,
     ) -> None:
+        self.languages = languages
+        self.small_text = small_text
         self.requested_mode = mode
         self.capabilities = capabilities or detect_system_capabilities()
         self.backend: BackendSelection = select_backend(mode, self.capabilities)
@@ -38,6 +42,8 @@ class TAGAN:
             image,
             prompt,
             rules_path=rules_path,
+            languages=self.languages,
+            small_text=self.small_text,
             enable_vlm_fallback=self.backend.vlm_enabled,
             vlm_adapter=None if self.backend.adapter == "heuristic" else self.backend.adapter,
             real_vlm_enabled=self.backend.vlm_enabled,
@@ -52,6 +58,9 @@ class TAGAN:
         prompt: str,
         rules_path: str | None = None,
         output_path: str | None = None,
+        *,
+        overwrite: bool = False,
+        inpaint: bool = False,
     ) -> dict[str, Any]:
         """Analyze, auto-fix, and revalidate a creative image."""
 
@@ -61,7 +70,11 @@ class TAGAN:
             image=image,
             prompt=prompt,
             rules_path=rules_path,
+            languages=self.languages,
+            small_text=self.small_text,
             output_path=output_path,
+            overwrite=overwrite,
+            inpaint=inpaint,
             enable_vlm_fallback=self.backend.vlm_enabled,
             vlm_adapter=None if self.backend.adapter == "heuristic" else self.backend.adapter,
             real_vlm_enabled=self.backend.vlm_enabled,

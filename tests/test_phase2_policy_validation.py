@@ -13,7 +13,7 @@ from tagan import analyze_creative
 from tagan.policy.color_validator import ColorValidator
 from tagan.policy.disclaimer_validator import DisclaimerValidator
 from tagan.policy.offer_validator import OfferValidator
-from tagan.policy.rules import ContentRules, load_content_rules
+from tagan.policy.rules import load_content_rules
 from tagan.policy.text_validator import TextValidator
 from tagan.policy.validator import PolicyValidator
 from tagan.core.ocr import OCRResult

@@ -7,7 +7,6 @@ from pathlib import Path
 from PIL import Image
 
 from tagan.core.ocr import OCRResult
-from tagan.schemas.report_schema import ExtractedText
 from tagan.vlm.base_vlm import BaseVLM
 from tagan.vlm.layout_validator import LayoutValidator
 from tagan.vlm.object_validator import ObjectValidator

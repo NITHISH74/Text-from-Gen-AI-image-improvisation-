@@ -260,6 +260,7 @@ def test_fix_creative_runs_end_to_end_with_final_validation(
     tmp_path: Path,
     monkeypatch,
 ) -> None:
+    monkeypatch.chdir(tmp_path)
     image_path = _image(tmp_path / "poster.png")
     rules_path = _content_rules(tmp_path / "rules.json")
 
@@ -286,6 +287,7 @@ def test_fix_creative_runs_end_to_end_with_final_validation(
 
 
 def test_public_fix_alias_and_tagan_fix_use_unified_pipeline(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.chdir(tmp_path)
     image_path = _image(tmp_path / "poster.png")
 
     def fake_analyze(image_path: str, *args, **kwargs) -> dict:
@@ -303,6 +305,7 @@ def test_public_fix_alias_and_tagan_fix_use_unified_pipeline(tmp_path: Path, mon
 
 
 def test_lightweight_reliability_loop_is_stable(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.chdir(tmp_path)
     image_paths = [_image(tmp_path / f"poster_{index}.png") for index in range(10)]
 
     def fake_analyze(image_path: str, *args, **kwargs) -> dict:

@@ -1,0 +1,35 @@
+name: TAGAN checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install project and CPU runtime
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e ".[dev]" maturin
+          python -m pip check
+      - name: Python suite
+        run: python -m pytest -q tests --cov=tagan --cov-fail-under=80
+      - name: Native checks
+        working-directory: rust
+        run: |
+          rustup component add rustfmt clippy
+          cargo fmt --check
+          cargo clippy --locked -- -D warnings
+          cargo test --locked
+          maturin build --release --locked -i python
+          python -m pip install target/wheels/*.whl
+      - name: Equivalence and performance
+        run: |
+          python -m rust.parity
+          python -c "import tagan_palette,pytest; tagan_palette.enable(); raise SystemExit(pytest.main(['-q','tests']))"
+          python -m evaluation.performance

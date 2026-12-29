@@ -13,7 +13,7 @@ authors = [{ name = "TAGAN Contributors" }]
 dependencies = [
     "easyocr>=1.7.1",
     "numpy>=1.24.0",
-    "opencv-python>=4.8.0",
+    "opencv-python-headless>=4.8.0",
     "Pillow>=10.0.0",
     "psutil>=7.2.0",
     "pyspellchecker>=0.8.0",
@@ -40,3 +40,6 @@ dev = [
 
 [tool.setuptools.packages.find]
 include = ["tagan*"]
+
+[tool.setuptools.package-data]
+"tagan.auto_fix" = ["yunet.onnx", "YUNET-LICENSE.txt"]

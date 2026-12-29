@@ -1,0 +1,386 @@
+[
+  {
+    "id": "5265",
+    "target": "let's find out",
+    "standard": {
+      "read": "lets find out let's find out",
+      "errors": 14,
+      "status": "review_required",
+      "missing": false,
+      "score": 92,
+      "changes": 2,
+      "pixels": 7037,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "lets find out let's find out",
+      "errors": 14,
+      "status": "review_required",
+      "missing": false,
+      "score": 92,
+      "changes": 2,
+      "pixels": 7037,
+      "outside": 0
+    }
+  },
+  {
+    "id": "0",
+    "target": "I love you Daddy",
+    "standard": {
+      "read": "love you Daddy lovecyoteDadk you",
+      "errors": 20,
+      "status": "review_required",
+      "missing": false,
+      "score": 85,
+      "changes": 12,
+      "pixels": 46156,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "love you Daddy you lovedlobeDad",
+      "errors": 19,
+      "status": "review_required",
+      "missing": false,
+      "score": 87,
+      "changes": 12,
+      "pixels": 85601,
+      "outside": 0
+    }
+  },
+  {
+    "id": "8775",
+    "target": "Happy Holidays",
+    "standard": {
+      "read": "Happy Holidays haw Happy Holidays",
+      "errors": 19,
+      "status": "review_required",
+      "missing": false,
+      "score": 92,
+      "changes": 5,
+      "pixels": 56455,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "Happy Holidays haw Happy Holidays",
+      "errors": 19,
+      "status": "review_required",
+      "missing": false,
+      "score": 93,
+      "changes": 5,
+      "pixels": 56442,
+      "outside": 0
+    }
+  },
+  {
+    "id": "5266",
+    "target": "Stronger God",
+    "standard": {
+      "read": "Stronger God",
+      "errors": 0,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "Stronger God",
+      "errors": 0,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0
+    }
+  },
+  {
+    "id": "10530",
+    "target": "happy face",
+    "standard": {
+      "read": "happy face happy hajoiyiliace MLA /",
+      "errors": 25,
+      "status": "review_required",
+      "missing": false,
+      "score": 78,
+      "changes": 19,
+      "pixels": 54934,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "happy face happy hajoiyiliace MLA",
+      "errors": 23,
+      "status": "review_required",
+      "missing": false,
+      "score": 78,
+      "changes": 19,
+      "pixels": 54814,
+      "outside": 0
+    }
+  },
+  {
+    "id": "1",
+    "target": "Happy Halloween",
+    "standard": {
+      "read": "Happy Halloween halloween",
+      "errors": 10,
+      "status": "review_required",
+      "missing": false,
+      "score": 92,
+      "changes": 4,
+      "pixels": 64205,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "Happy Halloween halloween",
+      "errors": 10,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 4,
+      "pixels": 64109,
+      "outside": 0
+    }
+  },
+  {
+    "id": "1755",
+    "target": "love",
+    "standard": {
+      "read": "Iove love",
+      "errors": 5,
+      "status": "review_required",
+      "missing": false,
+      "score": 88,
+      "changes": 2,
+      "pixels": 2511,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "Iove love",
+      "errors": 5,
+      "status": "review_required",
+      "missing": false,
+      "score": 88,
+      "changes": 2,
+      "pixels": 2511,
+      "outside": 0
+    }
+  },
+  {
+    "id": "8776",
+    "target": "Lou",
+    "standard": {
+      "read": "you Lou Lou",
+      "errors": 8,
+      "status": "review_required",
+      "missing": false,
+      "score": 93,
+      "changes": 6,
+      "pixels": 30336,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "you Lou Lou",
+      "errors": 8,
+      "status": "review_required",
+      "missing": false,
+      "score": 92,
+      "changes": 6,
+      "pixels": 32039,
+      "outside": 0
+    }
+  },
+  {
+    "id": "3510",
+    "target": "darling",
+    "standard": {
+      "read": "darling dalrlig",
+      "errors": 8,
+      "status": "review_required",
+      "missing": false,
+      "score": 91,
+      "changes": 6,
+      "pixels": 176090,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "darling delrling",
+      "errors": 9,
+      "status": "review_required",
+      "missing": false,
+      "score": 72,
+      "changes": 6,
+      "pixels": 178148,
+      "outside": 0
+    }
+  },
+  {
+    "id": "12285",
+    "target": "we'll be monsters",
+    "standard": {
+      "read": "just we'Il be monsters We\"lbe monsters we YOu",
+      "errors": 29,
+      "status": "review_required",
+      "missing": false,
+      "score": 78,
+      "changes": 11,
+      "pixels": 15239,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "just we'Il be monsters We\"lbe monsters we you",
+      "errors": 29,
+      "status": "review_required",
+      "missing": false,
+      "score": 80,
+      "changes": 11,
+      "pixels": 15201,
+      "outside": 0
+    }
+  },
+  {
+    "id": "7020",
+    "target": "some bunny loves you",
+    "standard": {
+      "read": "some Bunny loves yor somelunny loves yoU hance Jesse Thor and Chritache",
+      "errors": 51,
+      "status": "review_required",
+      "missing": false,
+      "score": 73,
+      "changes": 6,
+      "pixels": 27799,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "some Bunny loves yor somelunny loves yoU hance Jesse Thor and Chritache",
+      "errors": 51,
+      "status": "review_required",
+      "missing": false,
+      "score": 73,
+      "changes": 6,
+      "pixels": 39624,
+      "outside": 0
+    }
+  },
+  {
+    "id": "5267",
+    "target": "Santa Bear Xmas Volume 2017",
+    "standard": {
+      "read": "Santa Bear Xmas Volume 2017 Santa Bear Xmas Volume 2017 Santa Bear Xmas Volume 2017 Santa Bear XmaslVolume 2017",
+      "errors": 84,
+      "status": "review_required",
+      "missing": false,
+      "score": 86,
+      "changes": 12,
+      "pixels": 81272,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "Santa Bear Xmas Volume 2017 Santa Bear Xmas Volume 2017 Santa Bear Xmas Volume 2017 Santa Bear XmaslVolume 2017",
+      "errors": 84,
+      "status": "review_required",
+      "missing": false,
+      "score": 85,
+      "changes": 12,
+      "pixels": 81212,
+      "outside": 0
+    }
+  },
+  {
+    "id": "10531",
+    "target": "Fly Me to the Moon",
+    "standard": {
+      "read": "me Fly Me to the Moon",
+      "errors": 3,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 4,
+      "pixels": 39115,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "me Fly Me to the Moon",
+      "errors": 3,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 4,
+      "pixels": 39093,
+      "outside": 0
+    }
+  },
+  {
+    "id": "2",
+    "target": "Happy Birthday!",
+    "standard": {
+      "read": "Happy Birthdayl binhday HappycBipthdayl",
+      "errors": 25,
+      "status": "review_required",
+      "missing": false,
+      "score": 80,
+      "changes": 8,
+      "pixels": 49889,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "Happy Birthdayl binhday HappycBipthdayl",
+      "errors": 25,
+      "status": "review_required",
+      "missing": false,
+      "score": 80,
+      "changes": 8,
+      "pixels": 57510,
+      "outside": 0
+    }
+  },
+  {
+    "id": "1756",
+    "target": "B.A.",
+    "standard": {
+      "read": "BA sen",
+      "errors": 5,
+      "status": "fail",
+      "missing": true,
+      "score": 42,
+      "changes": 7,
+      "pixels": 13759,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "BA sen 70t~",
+      "errors": 10,
+      "status": "fail",
+      "missing": true,
+      "score": 35,
+      "changes": 7,
+      "pixels": 13744,
+      "outside": 0
+    }
+  },
+  {
+    "id": "8777",
+    "target": "David Byrne",
+    "standard": {
+      "read": "David Byrne David Byrne",
+      "errors": 12,
+      "status": "review_required",
+      "missing": false,
+      "score": 81,
+      "changes": 2,
+      "pixels": 7624,
+      "outside": 0
+    },
+    "inpaint": {
+      "read": "David Byrne David Byrne",
+      "errors": 12,
+      "status": "review_required",
+      "missing": false,
+      "score": 81,
+      "changes": 2,
+      "pixels": 7624,
+      "outside": 0
+    }
+  }
+]

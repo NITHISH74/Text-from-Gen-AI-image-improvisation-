@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "5265",
+    "target": "let's find out",
+    "read": "",
+    "errors": 14,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "0",
+    "target": "I love you Daddy",
+    "read": "yeu Dadyy I leve",
+    "errors": 15,
+    "status": "fail",
+    "missing": true,
+    "score": 27
+  },
+  {
+    "id": "8775",
+    "target": "Happy Holidays",
+    "read": "{Haaw",
+    "errors": 12,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "5266",
+    "target": "Stronger God",
+    "read": "Stronger God",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "10530",
+    "target": "happy face",
+    "read": "Rappy (ace Botilatob Sud- cDrd dn Ilc datuu} {tante ALA butp MIIVG",
+    "errors": 58,
+    "status": "fail",
+    "missing": false,
+    "score": 47
+  },
+  {
+    "id": "1",
+    "target": "Happy Halloween",
+    "read": "HAPPY HALLOWEEEN",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "1755",
+    "target": "love",
+    "read": "",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "8776",
+    "target": "Lou",
+    "read": "Pou",
+    "errors": 1,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "3510",
+    "target": "darling",
+    "read": "~daj lint",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12285",
+    "target": "we'll be monsters",
+    "read": "Wie Njusts YIOU 2e",
+    "errors": 15,
+    "status": "fail",
+    "missing": true,
+    "score": 18
+  },
+  {
+    "id": "7020",
+    "target": "some bunny loves you",
+    "read": "some bunybunny loves you Jesse Thor and Chritache (hiahce",
+    "errors": 37,
+    "status": "review_required",
+    "missing": false,
+    "score": 74
+  },
+  {
+    "id": "5267",
+    "target": "Santa Bear Xmas Volume 2017",
+    "read": "Santabear Smas(okmo21",
+    "errors": 10,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "10531",
+    "target": "Fly Me to the Moon",
+    "read": "Fly Mee to the Moon",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 83
+  },
+  {
+    "id": "2",
+    "target": "Happy Birthday!",
+    "read": "~irtthday! Sflappy",
+    "errors": 16,
+    "status": "fail",
+    "missing": true,
+    "score": 33
+  },
+  {
+    "id": "1756",
+    "target": "B.A.",
+    "read": "JMJUICA D34s $ Lsen",
+    "errors": 18,
+    "status": "fail",
+    "missing": true,
+    "score": 16
+  },
+  {
+    "id": "8777",
+    "target": "David Byrne",
+    "read": "",
+    "errors": 11,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "12286",
+    "target": "Gregg Eilers",
+    "read": "Eilers Mte Atoon Gregg ttLE",
+    "errors": 21,
+    "status": "review_required",
+    "missing": false,
+    "score": 64
+  },
+  {
+    "id": "3511",
+    "target": "audacieux",
+    "read": "audaciiux",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "7021",
+    "target": "and coffee",
+    "read": "and coffee",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "5268",
+    "target": "sisters in the gospel",
+    "read": "sisters in the gospel",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "10532",
+    "target": "MarIN",
+    "read": "Mari",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 89
+  },
+  {
+    "id": "3",
+    "target": "I \u2764\ufe0f USA",
+    "read": "'TSA",
+    "errors": 6,
+    "status": "fail",
+    "missing": true,
+    "score": 34
+  },
+  {
+    "id": "1757",
+    "target": "I'll Be There For You",
+    "read": "'IIl Be There For You",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 84
+  },
+  {
+    "id": "8778",
+    "target": "Fresh Popcorn",
+    "read": "dresh Popcorn",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 81
+  },
+  {
+    "id": "3512",
+    "target": "Happy Halloween",
+    "read": "Hallloween Happy",
+    "errors": 12,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "12287",
+    "target": "TANKS?",
+    "read": "TAkk?",
+    "errors": 2,
+    "status": "fail",
+    "missing": true,
+    "score": 32
+  },
+  {
+    "id": "7022",
+    "target": "Mia's Space",
+    "read": "Mias Space",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 83
+  },
+  {
+    "id": "5269",
+    "target": "Clue",
+    "read": "Clue",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "10533",
+    "target": "Milk",
+    "read": "Milk 8",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "4",
+    "target": "Ghoul",
+    "read": "Ghgul",
+    "errors": 1,
+    "status": "fail",
+    "missing": true,
+    "score": 37
+  },
+  {
+    "id": "1758",
+    "target": "don't worry be happy",
+    "read": "Dolorry be kppy",
+    "errors": 7,
+    "status": "fail",
+    "missing": true,
+    "score": 34
+  },
+  {
+    "id": "8779",
+    "target": "one can think before doing everything except love",
+    "read": "one can dinke doing evevhing extbveo vopda dry _ sipendr",
+    "errors": 32,
+    "status": "review_required",
+    "missing": false,
+    "score": 73
+  },
+  {
+    "id": "3513",
+    "target": "Skin of Nature Our Story",
+    "read": "~SKN 2F AAURE NATURE Qu",
+    "errors": 14,
+    "status": "review_required",
+    "missing": false,
+    "score": 80
+  },
+  {
+    "id": "12288",
+    "target": "Happy Birthday",
+    "read": "HAPPY EiRTHDAY",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 80
+  },
+  {
+    "id": "7023",
+    "target": "Oh baby",
+    "read": "Gh 6a6u",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 20
+  },
+  {
+    "id": "5270",
+    "target": "Paradise",
+    "read": "Rabr %ace",
+    "errors": 6,
+    "status": "fail",
+    "missing": true,
+    "score": 18
+  },
+  {
+    "id": "10534",
+    "target": "anew.me",
+    "read": "onew.me",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "5",
+    "target": "Happy Thanksgiving",
+    "read": "Ihankssquing SHahly",
+    "errors": 16,
+    "status": "fail",
+    "missing": true,
+    "score": 24
+  },
+  {
+    "id": "1759",
+    "target": "Happy Anniversary",
+    "read": "Happpy Annivesany",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 81
+  },
+  {
+    "id": "8780",
+    "target": "Happy Summer",
+    "read": "Happy Sunmer",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "3514",
+    "target": "RACE RECOVERY",
+    "read": "Mll iccovcry",
+    "errors": 7,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12289",
+    "target": "Learning About the Past",
+    "read": "Learng Aboout lne Past Boyt by Hanah Gromsson",
+    "errors": 28,
+    "status": "review_required",
+    "missing": false,
+    "score": 62
+  },
+  {
+    "id": "7024",
+    "target": "This Just In",
+    "read": "Sht Thlls",
+    "errors": 10,
+    "status": "fail",
+    "missing": true,
+    "score": 33
+  },
+  {
+    "id": "5271",
+    "target": "Idaho",
+    "read": "Idaho",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "10535",
+    "target": "R.I.P.",
+    "read": "URL",
+    "errors": 6,
+    "status": "fail",
+    "missing": true,
+    "score": 17
+  },
+  {
+    "id": "6",
+    "target": "Renee's 18th",
+    "read": "Renee '% U186",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 68
+  },
+  {
+    "id": "1760",
+    "target": "be as bold as your lipstick",
+    "read": "NLINML",
+    "errors": 25,
+    "status": "fail",
+    "missing": true,
+    "score": 22
+  },
+  {
+    "id": "8781",
+    "target": "no offense",
+    "read": "Nko @ffense'",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 63
+  },
+  {
+    "id": "3515",
+    "target": "Tiamo",
+    "read": "{USH(VI Tiomo ]",
+    "errors": 11,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12290",
+    "target": "women carry half the sky",
+    "read": "women carry half the sky",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "7025",
+    "target": "Alles Liebe von Gisela!",
+    "read": "Ales _libe Ales _ibe von Gjisela ! von Giselal 4\"' Rxukp=! (lus)",
+    "errors": 43,
+    "status": "review_required",
+    "missing": false,
+    "score": 56
+  },
+  {
+    "id": "5272",
+    "target": "After",
+    "read": "AA-ter",
+    "errors": 2,
+    "status": "fail",
+    "missing": true,
+    "score": 37
+  },
+  {
+    "id": "10536",
+    "target": "Dal\u00eda",
+    "read": "Dalia",
+    "errors": 1,
+    "status": "fail",
+    "missing": true,
+    "score": 44
+  },
+  {
+    "id": "7",
+    "target": "The End",
+    "read": "The End",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "1761",
+    "target": "A toast to your success",
+    "read": "4 toast to pou succcess",
+    "errors": 4,
+    "status": "review_required",
+    "missing": false,
+    "score": 80
+  },
+  {
+    "id": "8782",
+    "target": "you are important",
+    "read": "You arre importaintt",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 82
+  },
+  {
+    "id": "3516",
+    "target": "SAC State says",
+    "read": "SACsatesays",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "12291",
+    "target": "Take Home Folder",
+    "read": "Take Home Folder",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "7026",
+    "target": "bangsasawan liquid",
+    "read": "bangsaawan liqujd",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 78
+  },
+  {
+    "id": "10537",
+    "target": "Holy Holy Holy",
+    "read": "Holly 'Horlly Holly Holy dloz(y",
+    "errors": 17,
+    "status": "review_required",
+    "missing": false,
+    "score": 80
+  },
+  {
+    "id": "5273",
+    "target": "PAST DUE",
+    "read": "PAST DUE",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "8",
+    "target": "love!",
+    "read": "Covel",
+    "errors": 2,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "1762",
+    "target": "SMALL",
+    "read": "SMALL",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "8783",
+    "target": "Eggnog Nation",
+    "read": "NATION EcGnce",
+    "errors": 11,
+    "status": "review_required",
+    "missing": false,
+    "score": 79
+  },
+  {
+    "id": "3517",
+    "target": "dream stencil",
+    "read": "lore sectenxcl stennil duream",
+    "errors": 20,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12292",
+    "target": "my back has awesome timing",
+    "read": "",
+    "errors": 26,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "7027",
+    "target": "happy anniversary",
+    "read": "Happy Annivexsauy",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 65
+  },
+  {
+    "id": "10538",
+    "target": "open to opportunity",
+    "read": "EVtWV axm con\"la @mit} Occe",
+    "errors": 22,
+    "status": "fail",
+    "missing": true,
+    "score": 16
+  },
+  {
+    "id": "5274",
+    "target": "gone viral",
+    "read": "gone viRal",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "9",
+    "target": "we're making it up as this goes along",
+    "read": "",
+    "errors": 37,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "1763",
+    "target": "Happy Birthday to You",
+    "read": "Hapey Bxuidato Yov",
+    "errors": 8,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "8784",
+    "target": "Happy Birthday",
+    "read": "Hapy HAPQI BIRHDay",
+    "errors": 7,
+    "status": "fail",
+    "missing": true,
+    "score": 23
+  },
+  {
+    "id": "3518",
+    "target": "margot",
+    "read": "margot",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "12293",
+    "target": "TIDAL MASTERS",
+    "read": "71800 A\"i IivX TIDAL MASTERS",
+    "errors": 15,
+    "status": "review_required",
+    "missing": false,
+    "score": 68
+  },
+  {
+    "id": "7028",
+    "target": "Happy New Year",
+    "read": "Voxops q Squn",
+    "errors": 12,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "10539",
+    "target": "consensus",
+    "read": "onssnus",
+    "errors": 3,
+    "status": "fail",
+    "missing": true,
+    "score": 43
+  },
+  {
+    "id": "5275",
+    "target": "FAQ",
+    "read": "FAQ",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "10",
+    "target": "Loose Lemon",
+    "read": "Loose Lemon",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "1764",
+    "target": "VIN ROUGE",
+    "read": "VIN RuL RoUGE",
+    "errors": 4,
+    "status": "review_required",
+    "missing": false,
+    "score": 72
+  },
+  {
+    "id": "8785",
+    "target": "Happy 3rd Birthday Dakota",
+    "read": "HPPY 3d Birthday ~Dakota 3",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 87
+  },
+  {
+    "id": "3519",
+    "target": "Thank Ben",
+    "read": "Thank Thank Ben Tzank Thank",
+    "errors": 18,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "12294",
+    "target": "Merry Christmas",
+    "read": "Cnristmas Oerry",
+    "errors": 13,
+    "status": "fail",
+    "missing": true,
+    "score": 33
+  },
+  {
+    "id": "7029",
+    "target": "strengths me",
+    "read": "strengths me",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "10540",
+    "target": "tired as a mother",
+    "read": "tired aS & mother",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "5276",
+    "target": "f=ma",
+    "read": "f-ma",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 87
+  },
+  {
+    "id": "11",
+    "target": "The Road I'm On",
+    "read": "The Road On To",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "1765",
+    "target": "Happy Birthday Keisha",
+    "read": "Botkday Kena HARY",
+    "errors": 14,
+    "status": "fail",
+    "missing": true,
+    "score": 20
+  },
+  {
+    "id": "8786",
+    "target": "SALAKA DANCE ENSEMBLE",
+    "read": "nat",
+    "errors": 20,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "3520",
+    "target": "Merry Christmas",
+    "read": "Sihystnas",
+    "errors": 10,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12295",
+    "target": "I was simply born in the wrong country,",
+    "read": "was simply born in the wrong country",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "7030",
+    "target": "we all have stories to tell",
+    "read": "all hwe stonies We t tle",
+    "errors": 11,
+    "status": "review_required",
+    "missing": false,
+    "score": 77
+  },
+  {
+    "id": "10541",
+    "target": "I'll save you, sister...",
+    "read": "'I save You, Jister",
+    "errors": 7,
+    "status": "review_required",
+    "missing": false,
+    "score": 71
+  },
+  {
+    "id": "5277",
+    "target": "BEST DAD",
+    "read": "BEST DAD",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "12",
+    "target": "no school",
+    "read": "scfll",
+    "errors": 6,
+    "status": "fail",
+    "missing": true,
+    "score": 21
+  },
+  {
+    "id": "1766",
+    "target": "sexy",
+    "read": "tLAIN PLANTATION Aee _ en9 Erwy Na ao voiu Telty e xifrove forrr tkc PLPHKTC} SLNATION TTONE , YOU MASTIER ploone Glae yuur i Jatiges t KOIZS. onsiglel Naod MUee Jin ape % kville Marty bo Ockce 6l bo geauortry k ocntco ge %krurd Boh Ix $ Dkutowe vulne), e75 6se Owjn BefL MA.2b ave 138 te Taimorhyl 533 MIIEML 'TS BLANSTATIUN MasTer #ThOin-167 68'063-40 135590 CeyV Dia( hn5 Pabryc boyos qollo bley",
+    "errors": 394,
+    "status": "fail",
+    "missing": true,
+    "score": 20
+  },
+  {
+    "id": "8787",
+    "target": "SUGAR",
+    "read": "SUGAR",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "3521",
+    "target": "Come On Daddy You Can Do This!",
+    "read": "Come On Daddy You Can Do Thisl",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 84
+  },
+  {
+    "id": "12296",
+    "target": "there's no lovelier sight than kids walking home from the lake",
+    "read": "theres no loveb sight thain kids kids: horne walking fxom lake from lake",
+    "errors": 28,
+    "status": "review_required",
+    "missing": false,
+    "score": 76
+  },
+  {
+    "id": "7031",
+    "target": "coffee",
+    "read": "Coffee",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "10542",
+    "target": "if we are being written...",
+    "read": "if we are being being writen_",
+    "errors": 10,
+    "status": "review_required",
+    "missing": false,
+    "score": 84
+  },
+  {
+    "id": "5278",
+    "target": "yay",
+    "read": "Ya p Wus",
+    "errors": 6,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "13",
+    "target": "A Pinch of Joy",
+    "read": "A PiNbh Of JY",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 71
+  },
+  {
+    "id": "1767",
+    "target": "Happy Holidays 2018",
+    "read": "TIA DDDV ILM TID ^VC 907 Q",
+    "errors": 20,
+    "status": "fail",
+    "missing": true,
+    "score": 22
+  },
+  {
+    "id": "8788",
+    "target": "home",
+    "read": "Nerk hone",
+    "errors": 6,
+    "status": "fail",
+    "missing": true,
+    "score": 36
+  },
+  {
+    "id": "3522",
+    "target": "This Is My Day Off",
+    "read": "This I5 3",
+    "errors": 11,
+    "status": "fail",
+    "missing": true,
+    "score": 35
+  },
+  {
+    "id": "12297",
+    "target": "big hello!",
+    "read": "big hello!",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "7032",
+    "target": "My Other Ride Is Your Grandma",
+    "read": "My Other Ride Is Your Guandma",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 79
+  },
+  {
+    "id": "10543",
+    "target": "Creating Boundaries",
+    "read": "Creating Boundrries",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "5279",
+    "target": "summer is coming",
+    "read": "<SSss SlMm 3uaU@ Lm/jec Sunerx { M NNL",
+    "errors": 30,
+    "status": "fail",
+    "missing": true,
+    "score": 17
+  },
+  {
+    "id": "14",
+    "target": "hungry dogs are never loyal",
+    "read": "nty @935 are never lyal",
+    "errors": 9,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "1768",
+    "target": "Forever & ever",
+    "read": "Sonever ever",
+    "errors": 4,
+    "status": "review_required",
+    "missing": false,
+    "score": 79
+  },
+  {
+    "id": "8789",
+    "target": "Pinterest recipes to try today",
+    "read": "Qinterest recipes ty today",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 82
+  },
+  {
+    "id": "3523",
+    "target": "RELAX",
+    "read": "PFT AY",
+    "errors": 5,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12298",
+    "target": "Robotic Assisted Machining",
+    "read": "Machiing Robtic} Asist Acskly AotaElimgg F",
+    "errors": 29,
+    "status": "fail",
+    "missing": true,
+    "score": 22
+  },
+  {
+    "id": "7033",
+    "target": "LOSS OF TASTE",
+    "read": "LOSS OF TASTE",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "10544",
+    "target": "George Dawson's",
+    "read": "GEORGCE DAVONN 002 7216 Qid 5 ScRrorul FRZ / H",
+    "errors": 35,
+    "status": "fail",
+    "missing": true,
+    "score": 17
+  },
+  {
+    "id": "5280",
+    "target": "smile",
+    "read": "Imile Smb Smle",
+    "errors": 10,
+    "status": "review_required",
+    "missing": false,
+    "score": 76
+  },
+  {
+    "id": "15",
+    "target": "I love you Jaan",
+    "read": "I Cove You Jan",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 82
+  },
+  {
+    "id": "1769",
+    "target": "Mr. Cup",
+    "read": "Mr_Cup",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 72
+  },
+  {
+    "id": "8790",
+    "target": "where anything is possible",
+    "read": "whee anything is possible",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "12299",
+    "target": "let the",
+    "read": "let the",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "3524",
+    "target": "CH",
+    "read": "Otae ny e Iop Int Gil: uc Wia Wtn 0/ Orn Crx Sthe wcluctet Ahn ine Joitt ~af igF vuntr JuoiM Anrr Vni ole tiht JIot bat \" Dude 47motnn Ouv# Whny \" {n9n ~{yileliisu Jlut iclz 5 # walc vuli 74a 4i Cal Ut auao' Kratde ltevt '020 Vshl % 4olto 41*i Auet &lft MNAA Vltd Unsuutrs Fane Kib dtsni Jlmv_",
+    "errors": 291,
+    "status": "fail",
+    "missing": true,
+    "score": 12
+  },
+  {
+    "id": "7034",
+    "target": "NOTHING",
+    "read": "NO THING",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 74
+  },
+  {
+    "id": "10545",
+    "target": "bomb",
+    "read": "Boml",
+    "errors": 1,
+    "status": "fail",
+    "missing": true,
+    "score": 34
+  },
+  {
+    "id": "5281",
+    "target": "#stop the wait",
+    "read": "Wait NCue \"stop the",
+    "errors": 16,
+    "status": "review_required",
+    "missing": false,
+    "score": 82
+  },
+  {
+    "id": "16",
+    "target": "schikker",
+    "read": "U 1 schikker",
+    "errors": 4,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "1770",
+    "target": "see it go",
+    "read": "see it go",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 93
+  },
+  {
+    "id": "8791",
+    "target": "Happy Birthday Grayson",
+    "read": "Harpppy Birday Grayon (ugtubuctybadudstbedebbeottbelo",
+    "errors": 36,
+    "status": "fail",
+    "missing": true,
+    "score": 36
+  },
+  {
+    "id": "12300",
+    "target": "sunset",
+    "read": "sunst",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 89
+  },
+  {
+    "id": "3525",
+    "target": "what you don't understand you can make mean anything.",
+    "read": "what you don't undesrstandyou can make anything",
+    "errors": 8,
+    "status": "review_required",
+    "missing": false,
+    "score": 85
+  },
+  {
+    "id": "10546",
+    "target": "grow",
+    "read": "grow",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "7035",
+    "target": "grass",
+    "read": "Feneu Steelers",
+    "errors": 12,
+    "status": "fail",
+    "missing": true,
+    "score": 24
+  },
+  {
+    "id": "5282",
+    "target": "PFS Cover Art preview",
+    "read": "BEFS AUnl",
+    "errors": 18,
+    "status": "fail",
+    "missing": true,
+    "score": 14
+  },
+  {
+    "id": "17",
+    "target": "Cocky Professor",
+    "read": "Cocky Profesor",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "1771",
+    "target": "live happy",
+    "read": "Ive hel >",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 80
+  },
+  {
+    "id": "12301",
+    "target": "go away",
+    "read": "9o away Mrtn",
+    "errors": 6,
+    "status": "review_required",
+    "missing": false,
+    "score": 66
+  },
+  {
+    "id": "8792",
+    "target": "Joshua",
+    "read": "Joshua",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "3526",
+    "target": "Newgrounds: Pico Day 2019 - The New Challengers",
+    "read": "NBYgOuNDS @A z@19 THE NEW CHALLENGERS",
+    "errors": 15,
+    "status": "review_required",
+    "missing": false,
+    "score": 70
+  },
+  {
+    "id": "10547",
+    "target": "GREAT GRANDMA THE NAME SAYS IT ALL",
+    "read": "GREAT GRANDMA THE NAME SAYS IT ALL",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "7036",
+    "target": "investland",
+    "read": "investland",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 96
+  },
+  {
+    "id": "5283",
+    "target": "Happy Birthday Harry",
+    "read": "BIRTHDAY HARRY HAPPY",
+    "errors": 12,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "18",
+    "target": "Who Do I See in the Mirror?",
+    "read": "WHO DO THE MIRRO?? Vese Aghobiia AnradceolLy Ineno Ihuixa Ominul",
+    "errors": 45,
+    "status": "fail",
+    "missing": true,
+    "score": 20
+  },
+  {
+    "id": "1772",
+    "target": "BETME",
+    "read": "TmE",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 72
+  },
+  {
+    "id": "12302",
+    "target": "opinion or critique?",
+    "read": "opinion or critque?",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 83
+  },
+  {
+    "id": "8793",
+    "target": "spring",
+    "read": "spring",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 89
+  },
+  {
+    "id": "3527",
+    "target": "CURSE",
+    "read": "C U R S E",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 35
+  },
+  {
+    "id": "10548",
+    "target": "I can't breathe",
+    "read": "CAN\"'T BREATIHE Dal HoX dEkez {Aoeuby Ria",
+    "errors": 30,
+    "status": "review_required",
+    "missing": false,
+    "score": 56
+  },
+  {
+    "id": "7037",
+    "target": "people",
+    "read": "Thi Story ofDemocraccy A fistorys Ktiers de oginns orgins in of haowgs and lunoterl Ancient creceeex Te) Grenecce all Diogaaue hit uha ( lv_)hat t, (nther if to Thea : ugtor Poplc Ot.haue prahcee vhuln of unlungring the &dona badh WV) mtthyta people people People Petty",
+    "errors": 263,
+    "status": "review_required",
+    "missing": false,
+    "score": 62
+  },
+  {
+    "id": "5284",
+    "target": "Sweat Equity",
+    "read": "Sweat Equity",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "19",
+    "target": "Huginn",
+    "read": "Huginn",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 89
+  },
+  {
+    "id": "1773",
+    "target": "ALWAYS",
+    "read": "ALWAYS",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "12303",
+    "target": "You Are My Sunshine",
+    "read": "You AtyMMt Swsaie",
+    "errors": 8,
+    "status": "fail",
+    "missing": true,
+    "score": 15
+  },
+  {
+    "id": "8794",
+    "target": "everyone needs their own dragon",
+    "read": "their t Everyonneds diragor",
+    "errors": 22,
+    "status": "fail",
+    "missing": true,
+    "score": 34
+  },
+  {
+    "id": "3528",
+    "target": "Charlie",
+    "read": "Charlie",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "10549",
+    "target": "thank you!",
+    "read": "Thank Youl",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 82
+  },
+  {
+    "id": "7038",
+    "target": "Brown",
+    "read": "Brown",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 93
+  },
+  {
+    "id": "5285",
+    "target": "DAD YOU'RE AMAZING",
+    "read": "DAD Anazvg",
+    "errors": 10,
+    "status": "review_required",
+    "missing": false,
+    "score": 81
+  },
+  {
+    "id": "20",
+    "target": "Merry Christmas",
+    "read": "'Inevvys }' Ckviskag",
+    "errors": 14,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "1774",
+    "target": "Thanks for helping me grow, Dad",
+    "read": "Thanks kon 'hellping me 9row Dad",
+    "errors": 6,
+    "status": "review_required",
+    "missing": false,
+    "score": 79
+  },
+  {
+    "id": "12304",
+    "target": "Lovely",
+    "read": "Eovely",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 84
+  },
+  {
+    "id": "3529",
+    "target": "soft skills",
+    "read": "soft skills",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "8795",
+    "target": "MILLER MOTORCARS",
+    "read": "MILLER MOTORCARS",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "10550",
+    "target": "as long as I have a beckoning hand, I will never be defeated",
+    "read": "",
+    "errors": 60,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "7039",
+    "target": "Family",
+    "read": "Family",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "5286",
+    "target": "oh\u2014 busy day",
+    "read": "oh_ day ! busy",
+    "errors": 9,
+    "status": "review_required",
+    "missing": false,
+    "score": 89
+  },
+  {
+    "id": "21",
+    "target": "impin' ain't easy",
+    "read": "Qcenyy iqne (",
+    "errors": 14,
+    "status": "fail",
+    "missing": true,
+    "score": 20
+  },
+  {
+    "id": "1775",
+    "target": "elements",
+    "read": "07A- 30vs V TeLV Alnt elements (Ina hthal % Anset Ltat Lara = Mra 654r _ (302n Toutil Coet capa e4i2 Itrrn\" KuaiLaa And Lbt 7+5-0n ce Re oir",
+    "errors": 132,
+    "status": "fail",
+    "missing": false,
+    "score": 38
+  },
+  {
+    "id": "12305",
+    "target": "Bank of Jamaica",
+    "read": "BAK OF JMNACA",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 24
+  },
+  {
+    "id": "3530",
+    "target": "angular",
+    "read": "anguarr arguae",
+    "errors": 8,
+    "status": "review_required",
+    "missing": false,
+    "score": 67
+  },
+  {
+    "id": "8796",
+    "target": "I've been into astrology lately!",
+    "read": "Ive been into astrolgy latelyl",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 83
+  },
+  {
+    "id": "10551",
+    "target": "#SICK",
+    "read": "#Slck",
+    "errors": 1,
+    "status": "fail",
+    "missing": true,
+    "score": 26
+  },
+  {
+    "id": "7040",
+    "target": "wah",
+    "read": "Wahy",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 80
+  },
+  {
+    "id": "5287",
+    "target": "Lucy",
+    "read": "Lucy Lucy",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "22",
+    "target": "in the shadow of heaven",
+    "read": "in the shcadw of heaven",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 79
+  },
+  {
+    "id": "1776",
+    "target": "Happy Thanksgiving",
+    "read": "Thankegving #pPY",
+    "errors": 13,
+    "status": "review_required",
+    "missing": false,
+    "score": 68
+  },
+  {
+    "id": "12306",
+    "target": "love",
+    "read": "",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "3531",
+    "target": "This Indenture",
+    "read": "Tnis INDENTURE",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "8797",
+    "target": "Happy Days",
+    "read": "HAeY DAS MAPY",
+    "errors": 8,
+    "status": "fail",
+    "missing": true,
+    "score": 22
+  },
+  {
+    "id": "10552",
+    "target": "Happy New Year 2021",
+    "read": "",
+    "errors": 19,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "7041",
+    "target": "Insurance",
+    "read": "ance lmnsuz",
+    "errors": 9,
+    "status": "review_required",
+    "missing": false,
+    "score": 68
+  },
+  {
+    "id": "5288",
+    "target": "From Jean Shepherd",
+    "read": "Fen Jaasn Shyked Sn*wse } ~IcI",
+    "errors": 21,
+    "status": "fail",
+    "missing": true,
+    "score": 22
+  },
+  {
+    "id": "23",
+    "target": "LOVE",
+    "read": "LOVE",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "1777",
+    "target": "half girlfriend",
+    "read": "nalll grnlriena",
+    "errors": 7,
+    "status": "fail",
+    "missing": true,
+    "score": 24
+  },
+  {
+    "id": "12307",
+    "target": "key elements of a good cover letter",
+    "read": "of key lettter cover good elemerts = {yur oirrrio Uen",
+    "errors": 36,
+    "status": "review_required",
+    "missing": false,
+    "score": 70
+  },
+  {
+    "id": "3532",
+    "target": "MUSIC",
+    "read": "MlSI",
+    "errors": 2,
+    "status": "fail",
+    "missing": true,
+    "score": 26
+  },
+  {
+    "id": "10553",
+    "target": "they love each other",
+    "read": "they lcve k ctthev",
+    "errors": 7,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "8798",
+    "target": "Happy Thanksgiving",
+    "read": "Ipey lhankssvhg",
+    "errors": 8,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "7042",
+    "target": "Happy Valentine's Day",
+    "read": "QValenlies DAY",
+    "errors": 9,
+    "status": "review_required",
+    "missing": false,
+    "score": 79
+  },
+  {
+    "id": "5289",
+    "target": "Happy Birthday",
+    "read": "e1zy ~etele \"",
+    "errors": 12,
+    "status": "fail",
+    "missing": true,
+    "score": 17
+  },
+  {
+    "id": "24",
+    "target": "BONDS",
+    "read": "BONDS",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "1778",
+    "target": "LucyJackson",
+    "read": "Jackson (ycy",
+    "errors": 9,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "12308",
+    "target": "Back to Bed",
+    "read": "Back to Bed",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "3533",
+    "target": "3,000 decisions",
+    "read": "3,0(0 decisions",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 85
+  },
+  {
+    "id": "10554",
+    "target": "Happy Birthday",
+    "read": "apiPy Birthdla) Kah",
+    "errors": 8,
+    "status": "review_required",
+    "missing": false,
+    "score": 61
+  },
+  {
+    "id": "8799",
+    "target": "elephant",
+    "read": "ekephent",
+    "errors": 2,
+    "status": "fail",
+    "missing": true,
+    "score": 20
+  },
+  {
+    "id": "7043",
+    "target": "MR. PRICE",
+    "read": "MR PRICE",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "5290",
+    "target": "what the bleep is energy?",
+    "read": "what the bleeep is enegy",
+    "errors": 3,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "25",
+    "target": "my bestie",
+    "read": "my bestie",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "1779",
+    "target": "script",
+    "read": "scjuipts",
+    "errors": 3,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12309",
+    "target": "WE ARE MINT TO BE",
+    "read": "WE ARE MINT TO BE",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 71
+  },
+  {
+    "id": "3534",
+    "target": "RISK",
+    "read": "Risk",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 93
+  },
+  {
+    "id": "10555",
+    "target": "The Trials of Muhammad Ali",
+    "read": "THE Tipsof VAnId QA\"\"OL (Incmx",
+    "errors": 20,
+    "status": "review_required",
+    "missing": false,
+    "score": 62
+  },
+  {
+    "id": "8800",
+    "target": "Pearly Greyhound",
+    "read": "Pearlly Greyhound",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "7044",
+    "target": "Inspiration",
+    "read": "Inspiration Ehhlie Bhset Puran",
+    "errors": 19,
+    "status": "review_required",
+    "missing": false,
+    "score": 70
+  },
+  {
+    "id": "5291",
+    "target": "I'm Engaged Duh",
+    "read": "('m Engaged Duh",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 90
+  },
+  {
+    "id": "26",
+    "target": "Holy Week in Handprint Art",
+    "read": "Week in Handbint Art Holly",
+    "errors": 13,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "1780",
+    "target": "love",
+    "read": "love",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 93
+  },
+  {
+    "id": "12310",
+    "target": "BYE!!! We're so excited for your future!!!",
+    "read": "BYEEW Wel s 0 ere cited your youir futurel Yd:di",
+    "errors": 21,
+    "status": "fail",
+    "missing": true,
+    "score": 24
+  },
+  {
+    "id": "3535",
+    "target": "For Your Attention!",
+    "read": "For Your Attention!",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "10556",
+    "target": "Chicken",
+    "read": "Chicken ChlGeN _ Iksk Shcrpiy_ ing Lus",
+    "errors": 31,
+    "status": "review_required",
+    "missing": false,
+    "score": 66
+  },
+  {
+    "id": "8801",
+    "target": "Olivia",
+    "read": "CLu Uivia",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 34
+  },
+  {
+    "id": "7045",
+    "target": "gold",
+    "read": "gold",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 83
+  },
+  {
+    "id": "5292",
+    "target": "All Hail the King",
+    "read": "All Hail the King",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "27",
+    "target": "now is the right time",
+    "read": "now is the right time",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 89
+  },
+  {
+    "id": "1781",
+    "target": "Happy Easter!",
+    "read": "Easter! 'dtqppy",
+    "errors": 13,
+    "status": "review_required",
+    "missing": false,
+    "score": 66
+  },
+  {
+    "id": "12311",
+    "target": "LuminoxOx",
+    "read": "LuniinOx Denplconelcdut Pro-slervice",
+    "errors": 29,
+    "status": "fail",
+    "missing": true,
+    "score": 41
+  },
+  {
+    "id": "10557",
+    "target": "CHAMPAGNE BURGUNDY",
+    "read": "CHAMPAGNE BURGUNDY",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92
+  },
+  {
+    "id": "3536",
+    "target": "collateral mortgage",
+    "read": "Collerrtar mortgage",
+    "errors": 5,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "8802",
+    "target": "Dammit!",
+    "read": "DIMMn",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 23
+  },
+  {
+    "id": "7046",
+    "target": "BULLSHIT",
+    "read": "BullshiT",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 68
+  },
+  {
+    "id": "5293",
+    "target": "Love",
+    "read": "Love",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 93
+  },
+  {
+    "id": "28",
+    "target": "Thank You",
+    "read": "Thank",
+    "errors": 4,
+    "status": "review_required",
+    "missing": false,
+    "score": 85
+  },
+  {
+    "id": "1782",
+    "target": "Purpose",
+    "read": "",
+    "errors": 7,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "12312",
+    "target": "don't eat your friends",
+    "read": "don\"%t eat your friends",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 86
+  },
+  {
+    "id": "10558",
+    "target": "Crown Him With Many Crowns",
+    "read": "CEnmuG #oeuu Crown Him witt Crowns Amoed choir Argung by 2 Patt 2) part Piano John Levoiit N Lida bty Mubuc F4t_Htak J hh# Kelin 4+6713ts IotLelalr nkl by 1> Ill Hlom}i Grran Wust InII] Molgtt Many [auct 5 Teht",
+    "errors": 186,
+    "status": "fail",
+    "missing": false,
+    "score": 40
+  },
+  {
+    "id": "3537",
+    "target": "Hill",
+    "read": "Hill",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "8803",
+    "target": "the joy of giving",
+    "read": "the jow qivinq",
+    "errors": 6,
+    "status": "review_required",
+    "missing": false,
+    "score": 84
+  },
+  {
+    "id": "7047",
+    "target": "PROMISE",
+    "read": "~PRMISE",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 65
+  },
+  {
+    "id": "5294",
+    "target": "Tomorrow is another day",
+    "read": "Tomorrow is anther day",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 91
+  },
+  {
+    "id": "29",
+    "target": "INNOVATION",
+    "read": "IIVIVNUVIHI /UIIV",
+    "errors": 13,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "1783",
+    "target": "DEMOCRACY",
+    "read": "DiMNcrACCV",
+    "errors": 4,
+    "status": "fail",
+    "missing": true,
+    "score": 19
+  },
+  {
+    "id": "12313",
+    "target": "SPELL",
+    "read": "SPELL",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 84
+  },
+  {
+    "id": "10559",
+    "target": "Written and Directed By QT",
+    "read": "Wiien_qud Ditreected Bx By QT",
+    "errors": 11,
+    "status": "review_required",
+    "missing": false,
+    "score": 67
+  },
+  {
+    "id": "3538",
+    "target": "Level Up: The Living Videogame",
+    "read": "LETE F THE LIVING VICCNGFME KDS Mim",
+    "errors": 17,
+    "status": "fail",
+    "missing": true,
+    "score": 14
+  },
+  {
+    "id": "8804",
+    "target": "Keep Calm and Delete",
+    "read": "KEEPCALM AND DELETTE",
+    "errors": 2,
+    "status": "review_required",
+    "missing": false,
+    "score": 88
+  },
+  {
+    "id": "7048",
+    "target": "I'll tell you when we're gonna get rescued, not so sure now",
+    "read": "",
+    "errors": 59,
+    "status": "fail",
+    "missing": true,
+    "score": 25
+  },
+  {
+    "id": "5295",
+    "target": "Trump says 'no' to migrants",
+    "read": "BBIC CAAH \u20acASST peWW Trump says \"no to migrants",
+    "errors": 23,
+    "status": "review_required",
+    "missing": false,
+    "score": 63
+  },
+  {
+    "id": "30",
+    "target": "don't really know where we're going, but I'm sure it'll be fun!",
+    "read": "Don't really know where we're Il\"rn going but i'Ill be funl Tho In Ibuh Fulr 44E aeie t \u20ac Uieaehr Anated",
+    "errors": 53,
+    "status": "fail",
+    "missing": true,
+    "score": 30
+  },
+  {
+    "id": "1784",
+    "target": "vacation",
+    "read": "Vacation",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 94
+  },
+  {
+    "id": "12314",
+    "target": "He Made a Way in a Manger",
+    "read": "He Made a in a Manger Valu Ru Ilcl Icnto Vck} Watt 4 Tr] MT Wq UITA I 441n VDA u 4IDE EefIA udG(cl I1M Hh Kalari IVon intt Lst Doullag Vick Bah Lto Sov Mdl Way Tot 0J e",
+    "errors": 146,
+    "status": "fail",
+    "missing": false,
+    "score": 42
+  }
+]

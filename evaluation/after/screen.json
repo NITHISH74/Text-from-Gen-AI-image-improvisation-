@@ -1,0 +1,2171 @@
+[
+  {
+    "id": "5265",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "0",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8775",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5266",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10530",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1755",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "8776",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3510",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12285",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7020",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5267",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10531",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "2",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1756",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8777",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "12286",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3511",
+    "decision": "unchanged",
+    "skipped": [
+      "unverified_style_or_background",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7021",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "5268",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "10532",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "3",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1757",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8778",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3512",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12287",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7022",
+    "decision": "unchanged",
+    "skipped": [
+      "unverified_style_or_background",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5269",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10533",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "4",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "1758",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8779",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3513",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12288",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7023",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5270",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10534",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1759",
+    "decision": "unchanged",
+    "skipped": [
+      "unverified_style_or_background",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8780",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3514",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12289",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7024",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5271",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10535",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "6",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "1760",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8781",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3515",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12290",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "7025",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5272",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "10536",
+    "decision": "unchanged",
+    "skipped": [
+      "unverified_style_or_background",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "1761",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8782",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3516",
+    "decision": "unchanged",
+    "skipped": [
+      "protected_area"
+    ]
+  },
+  {
+    "id": "12291",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "7026",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10537",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5273",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "8",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1762",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "8783",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3517",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12292",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "7027",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10538",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5274",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "9",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "1763",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8784",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3518",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "12293",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7028",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10539",
+    "decision": "unchanged",
+    "skipped": [
+      "protected_area"
+    ]
+  },
+  {
+    "id": "5275",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "1764",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8785",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3519",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12294",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7029",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10540",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "5276",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "11",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "1765",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8786",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3520",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12295",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "7030",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10541",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5277",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "12",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1766",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8787",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "3521",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12296",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7031",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10542",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5278",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "13",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1767",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8788",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3522",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12297",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "7032",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10543",
+    "decision": "unchanged",
+    "skipped": [
+      "protected_area",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5279",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "14",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1768",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8789",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3523",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12298",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7033",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10544",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5280",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "15",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "1769",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_location"
+    ]
+  },
+  {
+    "id": "8790",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "12299",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "3524",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7034",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "10545",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "5281",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "16",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1770",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "8791",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12300",
+    "decision": "rolled_back",
+    "skipped": [],
+    "read": "sunst",
+    "errors": 1,
+    "status": "review_required",
+    "missing": false,
+    "score": 89,
+    "changes": 0,
+    "pixels": 0,
+    "outside": 0,
+    "rejected": [
+      "visual_quality_regressed",
+      "score_regressed"
+    ]
+  },
+  {
+    "id": "3525",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "10546",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "7035",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5282",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "17",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1771",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12301",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8792",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "3526",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "10547",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present",
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "7036",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "5283",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "18",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1772",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12302",
+    "decision": "unchanged",
+    "skipped": [
+      "protected_area",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8793",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "3527",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "10548",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7037",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "duplicate_or_already_present",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5284",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "19",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1773",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "12303",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8794",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3528",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10549",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7038",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "5285",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "20",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "1774",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12304",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "3529",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "8795",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "10550",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "7039",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "5286",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "21",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1775",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "12305",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3530",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8796",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10551",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7040",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5287",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "22",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1776",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12306",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "3531",
+    "decision": "unchanged",
+    "skipped": [
+      "unverified_style_or_background",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8797",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10552",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "7041",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5288",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "23",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "1777",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12307",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3532",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10553",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8798",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7042",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "5289",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "24",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "1778",
+    "decision": "unchanged",
+    "skipped": [
+      "protected_area",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12308",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "3533",
+    "decision": "unchanged",
+    "skipped": [
+      "protected_area"
+    ]
+  },
+  {
+    "id": "10554",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8799",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "7043",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "5290",
+    "decision": "accepted",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit"
+    ],
+    "read": "what the bleep is energy?",
+    "errors": 0,
+    "status": "review_required",
+    "missing": false,
+    "score": 92,
+    "changes": 1,
+    "pixels": 9406,
+    "outside": 0,
+    "rejected": []
+  },
+  {
+    "id": "25",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1779",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12309",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "3534",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10555",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8800",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7044",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "5291",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "26",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1780",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "12310",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3535",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10556",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "8801",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7045",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "5292",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "27",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "1781",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "12311",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "10557",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "3536",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "8802",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7046",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present"
+    ]
+  },
+  {
+    "id": "5293",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "28",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "1782",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "12312",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10558",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3537",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "8803",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7047",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "5294",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement"
+    ]
+  },
+  {
+    "id": "29",
+    "decision": "unchanged",
+    "skipped": [
+      "unrequested_edit",
+      "ambiguous_location",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "1783",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization"
+    ]
+  },
+  {
+    "id": "12313",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "10559",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "3538",
+    "decision": "unchanged",
+    "skipped": [
+      "weak_localization",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "8804",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit"
+    ]
+  },
+  {
+    "id": "7048",
+    "decision": "unchanged",
+    "skipped": [
+      "uncertain_absence",
+      "uncertain_absence"
+    ]
+  },
+  {
+    "id": "5295",
+    "decision": "unchanged",
+    "skipped": [
+      "duplicate_or_already_present",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location"
+    ]
+  },
+  {
+    "id": "30",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "duplicate_or_already_present",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "ambiguous_location"
+    ]
+  },
+  {
+    "id": "1784",
+    "decision": "unchanged",
+    "skipped": []
+  },
+  {
+    "id": "12314",
+    "decision": "unchanged",
+    "skipped": [
+      "ambiguous_replacement",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit",
+      "unrequested_edit"
+    ]
+  }
+]

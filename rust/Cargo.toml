@@ -1,0 +1,11 @@
+[package]
+name = "tagan_palette"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pyo3 = { version = "0.30.1", features = ["generate-import-lib"] }
+
+[lib]
+name = "_native"
+crate-type = ["cdylib"]

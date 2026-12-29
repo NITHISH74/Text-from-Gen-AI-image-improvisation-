@@ -1,0 +1,612 @@
+[
+  {
+    "id": "5265",
+    "target": "let's find out",
+    "standard": {
+      "read": "",
+      "errors": 14,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "uncertain_absence"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "",
+      "errors": 14,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "uncertain_absence"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "0",
+    "target": "I love you Daddy",
+    "standard": {
+      "read": "yeu Dadyy I leve",
+      "errors": 15,
+      "status": "fail",
+      "missing": true,
+      "score": 27,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "yeu Dadyy I leve",
+      "errors": 15,
+      "status": "fail",
+      "missing": true,
+      "score": 27,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "8775",
+    "target": "Happy Holidays",
+    "standard": {
+      "read": "{Haaw",
+      "errors": 12,
+      "status": "fail",
+      "missing": true,
+      "score": 19,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "unrequested_edit",
+        "ambiguous_location",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "{Haaw",
+      "errors": 12,
+      "status": "fail",
+      "missing": true,
+      "score": 19,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "unrequested_edit",
+        "ambiguous_location",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "5266",
+    "target": "Stronger God",
+    "standard": {
+      "read": "Stronger God",
+      "errors": 0,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "Stronger God",
+      "errors": 0,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "10530",
+    "target": "happy face",
+    "standard": {
+      "read": "Rappy (ace Botilatob Sud- cDrd dn Ilc datuu} {tante ALA butp MIIVG",
+      "errors": 58,
+      "status": "fail",
+      "missing": false,
+      "score": 47,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "Rappy (ace Botilatob Sud- cDrd dn Ilc datuu} {tante ALA butp MIIVG",
+      "errors": 58,
+      "status": "fail",
+      "missing": false,
+      "score": 47,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "1",
+    "target": "Happy Halloween",
+    "standard": {
+      "read": "HAPPY HALLOWEEEN",
+      "errors": 1,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "ambiguous_replacement",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "HAPPY HALLOWEEEN",
+      "errors": 1,
+      "status": "review_required",
+      "missing": false,
+      "score": 90,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "ambiguous_replacement",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "1755",
+    "target": "love",
+    "standard": {
+      "read": "",
+      "errors": 4,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "uncertain_absence"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "",
+      "errors": 4,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "uncertain_absence"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "8776",
+    "target": "Lou",
+    "standard": {
+      "read": "Pou",
+      "errors": 1,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "Pou",
+      "errors": 1,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "3510",
+    "target": "darling",
+    "standard": {
+      "read": "~daj lint",
+      "errors": 4,
+      "status": "fail",
+      "missing": true,
+      "score": 19,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "~daj lint",
+      "errors": 4,
+      "status": "fail",
+      "missing": true,
+      "score": 19,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "12285",
+    "target": "we'll be monsters",
+    "standard": {
+      "read": "Wie Njusts YIOU 2e",
+      "errors": 15,
+      "status": "fail",
+      "missing": true,
+      "score": 18,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "ambiguous_location",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "Wie Njusts YIOU 2e",
+      "errors": 15,
+      "status": "fail",
+      "missing": true,
+      "score": 18,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit",
+        "ambiguous_location",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "7020",
+    "target": "some bunny loves you",
+    "standard": {
+      "read": "some bunybunny loves you Jesse Thor and Chritache (hiahce",
+      "errors": 37,
+      "status": "review_required",
+      "missing": false,
+      "score": 74,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "some bunybunny loves you Jesse Thor and Chritache (hiahce",
+      "errors": 37,
+      "status": "review_required",
+      "missing": false,
+      "score": 74,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "5267",
+    "target": "Santa Bear Xmas Volume 2017",
+    "standard": {
+      "read": "Santabear Smas(okmo21",
+      "errors": 10,
+      "status": "fail",
+      "missing": true,
+      "score": 19,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "Santabear Smas(okmo21",
+      "errors": 10,
+      "status": "fail",
+      "missing": true,
+      "score": 19,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "10531",
+    "target": "Fly Me to the Moon",
+    "standard": {
+      "read": "Fly Mee to the Moon",
+      "errors": 1,
+      "status": "review_required",
+      "missing": false,
+      "score": 83,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "Fly Mee to the Moon",
+      "errors": 1,
+      "status": "review_required",
+      "missing": false,
+      "score": 83,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "2",
+    "target": "Happy Birthday!",
+    "standard": {
+      "read": "~irtthday! Sflappy",
+      "errors": 16,
+      "status": "fail",
+      "missing": true,
+      "score": 33,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "~irtthday! Sflappy",
+      "errors": 16,
+      "status": "fail",
+      "missing": true,
+      "score": 33,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "weak_localization",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "1756",
+    "target": "B.A.",
+    "standard": {
+      "read": "JMJUICA D34s $ Lsen",
+      "errors": 18,
+      "status": "fail",
+      "missing": true,
+      "score": 16,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "unrequested_edit",
+        "ambiguous_location",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "JMJUICA D34s $ Lsen",
+      "errors": 18,
+      "status": "fail",
+      "missing": true,
+      "score": 16,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "unrequested_edit",
+        "ambiguous_location",
+        "unrequested_edit",
+        "unrequested_edit",
+        "unrequested_edit"
+      ],
+      "rejection_reasons": []
+    }
+  },
+  {
+    "id": "8777",
+    "target": "David Byrne",
+    "standard": {
+      "read": "",
+      "errors": 11,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "uncertain_absence"
+      ],
+      "rejection_reasons": []
+    },
+    "inpaint": {
+      "read": "",
+      "errors": 11,
+      "status": "fail",
+      "missing": true,
+      "score": 25,
+      "changes": 0,
+      "pixels": 0,
+      "outside": 0,
+      "decision": "unchanged",
+      "skipped": [
+        "uncertain_absence"
+      ],
+      "rejection_reasons": []
+    }
+  }
+]

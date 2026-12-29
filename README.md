@@ -304,3 +304,25 @@ examples/     Demo scripts
 ## License
 
 Licensed under [GNU-3.0](LICENSE).
+
+## Output safety and optional quality controls
+
+Existing calls continue to use English OCR and the original background fill. Use these options when the input warrants them.
+
+```python
+from tagan import TAGAN, review_reasons
+
+client = TAGAN(mode="core", languages=["fr", "en"], small_text=True)
+report = client.analyze("poster.png", 'Headline "Musée du Louvre"')
+print(review_reasons(report))
+result = client.fix("poster.png", 'Headline "Musée du Louvre"', inpaint=True)
+print(result["fixed_image"])
+```
+
+- Choose a compatible EasyOCR language group. Additional weights may download on first use. Small-text mode increases resolution up to 3× within a 2560-pixel budget when possible and maps boxes back to source coordinates. It can increase latency.
+- Automatic repair checks placement, faces, surrounding detail and existing lettering. It estimates type and background locally. Inpainting remains optional. Logos, stylized fonts and shadows need visual review. Inspect `result["report"]["phase_4_report"]["decision"]` for `accepted`, `unchanged` or `rolled_back`. Unsafe edits can return the original image. See the [240-image retest](evaluation/RETEST.md).
+- The source image cannot be its own destination. Existing explicit outputs require `overwrite=True`. Automatic filenames receive a unique suffix on collision. TAGAN stages the image and runs final analysis before publishing it. A completed analysis may still report a failing score. On POSIX, no-overwrite publication requires hard-link support.
+- Numeric zero is honored for both color limits. Use omitted or null fields for defaults. A visual score of 100 without detected text does not prove legibility. Check `review_reasons(report)` for missing text and independent creative and policy statuses. A blank design can be intentional.
+- For offline VLM deployments set `TAGAN_FLORENCE_REVISION` and `TAGAN_QWEN_REVISION` to reviewed 40-character snapshot commit IDs present in the local model cache. The values are optional for compatibility. Keep them fixed throughout a process. Loading custom model code requires trusting its source.
+
+See [evaluation and reproduction](evaluation/README.md) and [the original migration baseline](MIGRATION.md).

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from difflib import SequenceMatcher
 
 from tagan.core.validator import extract_expected_text, normalize_text
@@ -78,3 +79,7 @@ def _dedupe(values: list[str]) -> list[str]:
         seen.add(key)
         deduped.append(value.strip())
     return deduped
+
+def copy_key(text: str) -> str:
+    """Fold whitespace and case without losing accents, currency or digits."""
+    return " ".join(unicodedata.normalize("NFC", text).casefold().split())
