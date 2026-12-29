@@ -22,6 +22,9 @@ class RemovalResult:
 class SmartTextRemoval:
     """Cover incorrect text regions while sampling nearby background color."""
 
+    def __init__(self, *, inpaint: bool = False) -> None:
+        self.inpaint = inpaint
+
     def remove(self, image: Image.Image, fixes: list[PlannedFix]) -> RemovalResult:
         working = image.convert("RGB").copy()
         applied: list[AppliedFix] = []
@@ -30,11 +33,17 @@ class SmartTextRemoval:
             if bbox is None:
                 continue
             padded = _pad_rect(bbox, working.size, padding=6)
-            fill = _sample_border_color(working, padded)
-            draw = ImageDraw.Draw(working)
-            draw.rounded_rectangle(padded, radius=2, fill=fill)
-            patch = working.crop(padded).filter(ImageFilter.GaussianBlur(radius=0.35))
-            working.paste(patch, padded)
+            if padded[2] < padded[0] or padded[3] < padded[1]:
+                continue
+            pixel_count = (padded[2] - padded[0] + 1) * (padded[3] - padded[1] + 1)
+            if self.inpaint and pixel_count < working.width * working.height * 0.5:
+                _restore_background(working, padded)
+            else:
+                fill = _sample_border_color(working, padded)
+                draw = ImageDraw.Draw(working)
+                draw.rounded_rectangle(padded, radius=2, fill=fill)
+                patch = working.crop(padded).filter(ImageFilter.GaussianBlur(radius=0.35))
+                working.paste(patch, padded)
             applied.append(
                 {
                     "action": "remove_text",
@@ -77,3 +86,18 @@ def _sample_border_color(image: Image.Image, rect: tuple[int, int, int, int]) ->
 def _rect_area(rect: tuple[int, int, int, int]) -> int:
     left, top, right, bottom = rect
     return max(0, right - left) * max(0, bottom - top)
+
+
+def _restore_background(image: Image.Image, rect: tuple[int, int, int, int]) -> None:
+    """Fill only the selected region using nearby color gradients."""
+    import cv2
+    import numpy as np
+
+    left, top, right, bottom = rect
+    box = _pad_rect(rect, image.size, padding=12)
+    x, y, end_x, end_y = box
+    crop = np.asarray(image.crop((x, y, end_x + 1, end_y + 1)))
+    mask = np.zeros(crop.shape[:2], dtype=np.uint8)
+    mask[top - y : bottom - y + 1, left - x : right - x + 1] = 255
+    restored = cv2.inpaint(crop, mask, 3, cv2.INPAINT_TELEA)
+    image.paste(Image.fromarray(restored), (x, y), Image.fromarray(mask))

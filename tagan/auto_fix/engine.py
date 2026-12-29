@@ -3,16 +3,21 @@
 from __future__ import annotations
 
 import json
+import os
+import shutil
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from typing import Any
+from uuid import uuid4
 
 from PIL import Image
 
-from tagan.auto_fix.policy_auto_fix import PolicyAutoFix
-from tagan.auto_fix.layout import rect_from_bbox
+from tagan.auto_fix.acceptance import assess
 from tagan.auto_fix.output import OutputGenerator
 from tagan.auto_fix.planner import AutoFixPlanner
-from tagan.auto_fix.schemas import AppliedFix, AutoFixResult, PlannedFix
+from tagan.auto_fix.policy_auto_fix import PolicyAutoFix
+from tagan.auto_fix.safe_render import render
+from tagan.auto_fix.schemas import AppliedFix, AutoFixResult
 from tagan.auto_fix.text_reinsertion import SmartTextReinsertion
 from tagan.auto_fix.text_removal import SmartTextRemoval
 from tagan.auto_fix.text_repair import TextRepairEngine
@@ -38,7 +43,7 @@ class AutoFixEngine:
         self.planner = planner or AutoFixPlanner()
         self.policy_auto_fix = policy_auto_fix or PolicyAutoFix()
         self.text_repair = text_repair or TextRepairEngine()
-        self.text_removal = text_removal or SmartTextRemoval()
+        self.text_removal = text_removal
         self.text_reinsertion = text_reinsertion or SmartTextReinsertion()
         self.output_generator = output_generator or OutputGenerator()
 
@@ -49,6 +54,10 @@ class AutoFixEngine:
         prompt: str,
         rules_path: str | None = None,
         output_path: str | None = None,
+        overwrite: bool = False,
+        inpaint: bool = False,
+        languages: list[str] | None = None,
+        small_text: bool = False,
         enable_vlm_fallback: bool = True,
         vlm_adapter: str | None = None,
         real_vlm_enabled: bool | None = False,
@@ -56,65 +65,105 @@ class AutoFixEngine:
         runtime_metadata: RuntimeMetadata | None = None,
     ) -> AutoFixResult:
         loaded_image = load_image(image)
+        fixed_path = (
+            Path(output_path).expanduser().resolve()
+            if output_path
+            else _default_output_path(loaded_image.path)
+        )
+        if fixed_path.exists():
+            if fixed_path.samefile(loaded_image.path):
+                raise ValueError("The output cannot replace the source image")
+            if output_path and not overwrite:
+                raise FileExistsError(f"Output exists: {fixed_path}")
+            if not output_path:
+                fixed_path = fixed_path.with_name(
+                    f"{loaded_image.path.stem}_{uuid4().hex}_tagan_fixed{fixed_path.suffix}"
+                )
+        source_vlm: list[dict] = []
         original_report = analyze_creative(
             str(loaded_image.path),
             prompt,
+            _source_vlm=source_vlm,
             rules_path=rules_path,
             enable_vlm_fallback=enable_vlm_fallback,
             vlm_adapter=vlm_adapter,
             real_vlm_enabled=real_vlm_enabled,
             model_cache_dir=model_cache_dir,
+            languages=languages,
+            small_text=small_text,
             include_runtime=runtime_metadata is not None,
             runtime_metadata=runtime_metadata,
         )
-        vlm_analysis = self._vlm_analysis(
-            image_path=str(loaded_image.path),
-            prompt=prompt,
-            enabled=enable_vlm_fallback,
-            adapter=vlm_adapter,
-            real_vlm_enabled=real_vlm_enabled,
-            model_cache_dir=model_cache_dir,
+        vlm_analysis = (
+            source_vlm[0]
+            if source_vlm
+            else self._vlm_analysis(
+                image_path=str(loaded_image.path),
+                prompt=prompt,
+                enabled=enable_vlm_fallback,
+                adapter=vlm_adapter,
+                real_vlm_enabled=real_vlm_enabled,
+                model_cache_dir=model_cache_dir,
+            )
         )
         content_rules = _load_content_rules_json(rules_path)
-        plan = self.planner.create_plan(
-            phase_1_report=original_report,
-            vlm_analysis=vlm_analysis,
-            content_rules=content_rules,
+        plan, candidate, alpha, fixes_applied, skipped = self.propose(
+            loaded_image.path, fixed_path.suffix, original_report, vlm_analysis, content_rules, inpaint
         )
-        normalized_fixes = self.policy_auto_fix.normalize(plan["fixes"], content_rules)
-        repair = self.text_repair.repair(normalized_fixes, prompt=prompt)
-
-        with Image.open(loaded_image.path) as source:
-            working = source.convert("RGB").copy()
-        removal_fixes = repair.removals + repair.replacements
-        removal = self.text_removal.remove(working, removal_fixes)
-        occupied = _occupied_rects(original_report, removal_fixes)
-        reinsertion_fixes = repair.replacements + repair.insertions
-        reinsertion = self.text_reinsertion.insert(removal.image, reinsertion_fixes, occupied=occupied)
-
-        fixed_path = Path(output_path).expanduser().resolve() if output_path else _default_output_path(loaded_image.path)
         fixed_path.parent.mkdir(parents=True, exist_ok=True)
-        reinsertion.image.save(fixed_path)
-        fixes_applied = _merge_applied(removal.applied, reinsertion.applied)
-
-        fixed_report = analyze_creative(
-            str(fixed_path),
-            prompt,
-            rules_path=rules_path,
-            enable_vlm_fallback=enable_vlm_fallback,
-            vlm_adapter=vlm_adapter,
-            real_vlm_enabled=real_vlm_enabled,
-            model_cache_dir=model_cache_dir,
-            include_runtime=runtime_metadata is not None,
-            runtime_metadata=runtime_metadata,
-        )
+        with TemporaryDirectory(dir=fixed_path.parent) as directory:
+            staged = Path(directory) / fixed_path.name
+            if alpha is not None:
+                candidate = candidate.copy()
+                candidate.putalpha(alpha)
+            candidate.save(staged)
+            fixed_report = analyze_creative(
+                str(staged),
+                prompt,
+                rules_path=rules_path,
+                enable_vlm_fallback=enable_vlm_fallback,
+                vlm_adapter=vlm_adapter,
+                real_vlm_enabled=real_vlm_enabled,
+                model_cache_dir=model_cache_dir,
+                languages=languages,
+                small_text=small_text,
+                include_runtime=runtime_metadata is not None,
+                runtime_metadata=runtime_metadata,
+            )
+            rejection = assess(
+                original_report,
+                fixed_report,
+                fixes_applied,
+                plan["target_text"],
+                loaded_image.path,
+                staged,
+            )
+            decision = "accepted"
+            if rejection:
+                decision = "rolled_back" if fixes_applied else "unchanged"
+                fixes_applied = []
+                if staged.suffix.lower() == loaded_image.path.suffix.lower():
+                    shutil.copyfile(loaded_image.path, staged)
+                elif decision == "rolled_back":
+                    with Image.open(loaded_image.path) as original:
+                        original.convert("RGBA" if alpha is not None else "RGB").save(staged)
+                fixed_report = dict(original_report)
+            if output_path and overwrite:
+                os.replace(staged, fixed_path)
+            elif os.name == "nt":
+                # Windows rename fails if the destination exists, including on FAT.
+                staged.rename(fixed_path)
+            else:
+                # Publish atomically without clobbering a concurrently created file.
+                os.link(staged, fixed_path)
+            fixed_report["image_path"] = str(fixed_path)
         unified_report = build_unified_report(
             phase_1_report=original_report,
             vlm_analysis=vlm_analysis,
             runtime_metadata=runtime_metadata,
         )
         phase_confidence = min(plan["confidence"], _applied_confidence(fixes_applied))
-        return self.output_generator.build(
+        result = self.output_generator.build(
             original_report=original_report,
             fixed_report=fixed_report,
             issues_found=plan["issues_found"],
@@ -123,6 +172,43 @@ class AutoFixEngine:
             fixed_image=str(fixed_path),
             unified_report=unified_report,
         )
+
+        result["report"]["phase_4_report"].update(
+            decision=decision,
+            skipped=skipped,
+            rejection_reasons=rejection if decision == "rolled_back" else [],
+        )
+        return result
+
+    def propose(self, source_path, output_suffix, original_report, vlm_analysis, content_rules, inpaint):
+        """Produce an unverified candidate. Only fix() may publish a repair."""
+        plan = self.planner.create_plan(
+            phase_1_report=original_report,
+            vlm_analysis=vlm_analysis,
+            content_rules=content_rules,
+        )
+        normalized_fixes = self.policy_auto_fix.normalize(plan["fixes"], content_rules)
+        repair = self.text_repair.repair(normalized_fixes, prompt=original_report["prompt"])
+
+        with Image.open(source_path) as source:
+            working = source.convert("RGB").copy()
+            alpha = None
+            if output_suffix.lower() in {".png", ".webp", ".tif", ".tiff"} and (
+                "A" in source.getbands() or "transparency" in source.info
+            ):
+                alpha = source.convert("RGBA").getchannel("A")
+        candidate, fixes_applied, skipped = render(
+            working,
+            alpha,
+            repair,
+            original_report,
+            plan["target_text"],
+            vlm_analysis,
+            inpaint,
+            self.text_reinsertion,
+            self.text_removal,
+        )
+        return plan, candidate, alpha, fixes_applied, skipped
 
     def _vlm_analysis(
         self,
@@ -153,6 +239,10 @@ def fix_creative(
     rules_path: str | None = None,
     *,
     output_path: str | None = None,
+    overwrite: bool = False,
+    inpaint: bool = False,
+    languages: list[str] | None = None,
+    small_text: bool = False,
     enable_vlm_fallback: bool = True,
     vlm_adapter: str | None = None,
     real_vlm_enabled: bool | None = False,
@@ -166,6 +256,10 @@ def fix_creative(
         prompt=prompt,
         rules_path=rules_path,
         output_path=output_path,
+        overwrite=overwrite,
+        inpaint=inpaint,
+        languages=languages,
+        small_text=small_text,
         enable_vlm_fallback=enable_vlm_fallback,
         vlm_adapter=vlm_adapter,
         real_vlm_enabled=real_vlm_enabled,
@@ -185,31 +279,6 @@ def _load_content_rules_json(path: str | None) -> dict[str, Any] | None:
     with rules_path.open("r", encoding="utf-8") as handle:
         data = json.load(handle)
     return data if isinstance(data, dict) else None
-
-
-def _occupied_rects(original_report: dict[str, Any], removed_fixes: list[PlannedFix]) -> list[tuple[int, int, int, int]]:
-    removed = {str(fix.get("evidence", {}).get("detected_text") or fix.get("evidence", {}).get("text") or "") for fix in removed_fixes}
-    occupied: list[tuple[int, int, int, int]] = []
-    for entry in original_report.get("extracted_text", []):
-        if str(entry.get("text", "")) in removed:
-            continue
-        rect = rect_from_bbox(entry.get("bbox"))
-        if rect:
-            occupied.append(rect)
-    return occupied
-
-
-def _merge_applied(removals: list[AppliedFix], insertions: list[AppliedFix]) -> list[AppliedFix]:
-    merged = list(removals)
-    for insertion in insertions:
-        if insertion["action"] == "replace_text":
-            for removal in removals:
-                if removal["bbox"] == insertion["bbox"] or removal["source_text"] == insertion["source_text"]:
-                    removal["action"] = "replace_text"
-                    removal["replacement_text"] = insertion["replacement_text"]
-                    break
-        merged.append(insertion)
-    return merged
 
 
 def _applied_confidence(fixes: list[AppliedFix]) -> float:

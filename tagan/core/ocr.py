@@ -65,6 +65,7 @@ def extract_text(
     image_path: str,
     *,
     languages: list[str] | None = None,
+    small_text: bool = False,
     confidence_threshold: float = DEFAULT_CONFIDENCE_THRESHOLD,
 ) -> OCRResult:
     """Extract visible text from an image using EasyOCR first.
@@ -76,7 +77,22 @@ def extract_text(
     selected_languages = languages or ["en"]
     try:
         reader = _build_reader(selected_languages)
-        raw_results = reader.readtext(image_path, detail=1, paragraph=False)
+        scale = 1
+        if small_text:
+            import cv2
+            from PIL import Image
+
+            with Image.open(image_path) as source:
+                # Increase recognition resolution too, within EasyOCR's canvas limit.
+                scale = max(1, min(3, 2560 // max(source.size)))
+            if scale > 1:
+                image = cv2.imread(image_path)
+                image = cv2.resize(image, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
+                raw_results = reader.readtext(image, detail=1, paragraph=False, min_size=5)
+            else:
+                raw_results = reader.readtext(image_path, detail=1, paragraph=False, min_size=5)
+        else:
+            raw_results = reader.readtext(image_path, detail=1, paragraph=False)
     except Exception as exc:  # EasyOCR may fail during model setup or inference.
         return OCRResult(
             extracted_text=[],
@@ -101,7 +117,7 @@ def extract_text(
             {
                 "text": text,
                 "confidence": round(confidence, 4),
-                "bbox": _normalize_bbox(bbox),
+                "bbox": [[x / scale, y / scale] for x, y in _normalize_bbox(bbox)],
             }
         )
 

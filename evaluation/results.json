@@ -1,0 +1,317 @@
+[
+  {
+    "case": "headline",
+    "mode": "default",
+    "expected": "Reduce your risk of coronavirus infection",
+    "observed": "Reduce your risk of coronavirus infection",
+    "checks": {},
+    "errors": 0,
+    "characters": 41,
+    "seconds": 9.423
+  },
+  {
+    "case": "headline",
+    "mode": "configured",
+    "expected": "Reduce your risk of coronavirus infection",
+    "observed": "Reduce your risk of coronavirus infection",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 41,
+    "seconds": 0.134
+  },
+  {
+    "case": "footer",
+    "mode": "default",
+    "expected": "World Health Organization",
+    "observed": "World Health Organization",
+    "checks": {},
+    "errors": 0,
+    "characters": 25,
+    "seconds": 0.089
+  },
+  {
+    "case": "footer",
+    "mode": "configured",
+    "expected": "World Health Organization",
+    "observed": "World Health Organization",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 25,
+    "seconds": 0.26
+  },
+  {
+    "case": "palace",
+    "mode": "default",
+    "expected": "Palais du LOUVRE",
+    "observed": "[Palais du LOUVRE",
+    "checks": {},
+    "errors": 1,
+    "characters": 16,
+    "seconds": 0.117
+  },
+  {
+    "case": "palace",
+    "mode": "configured",
+    "expected": "Palais du LOUVRE",
+    "observed": "[Palais du LOUVRE",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 1,
+    "characters": 16,
+    "seconds": 2.206
+  },
+  {
+    "case": "arts",
+    "mode": "default",
+    "expected": "LES ARTS D\u00c9CORATIFS",
+    "observed": "LES ARTS DECORATIFS",
+    "checks": {},
+    "errors": 1,
+    "characters": 19,
+    "seconds": 0.153
+  },
+  {
+    "case": "arts",
+    "mode": "configured",
+    "expected": "LES ARTS D\u00c9CORATIFS",
+    "observed": "LES ARTS D\u00c9CORATIFS",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 19,
+    "seconds": 0.107
+  },
+  {
+    "case": "museum",
+    "mode": "default",
+    "expected": "Mus\u00e9e du LOUVRE",
+    "observed": "[Musee du LOUVRE",
+    "checks": {},
+    "errors": 2,
+    "characters": 15,
+    "seconds": 0.123
+  },
+  {
+    "case": "museum",
+    "mode": "configured",
+    "expected": "Mus\u00e9e du LOUVRE",
+    "observed": "[Mus\u00e9e du LOUVRE",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 1,
+    "characters": 15,
+    "seconds": 0.105
+  },
+  {
+    "case": "theatre",
+    "mode": "default",
+    "expected": "Th\u00e9\u00e2tre du PALAIS-ROYAL",
+    "observed": "Theatre du PALAIS-Royal",
+    "checks": {},
+    "errors": 2,
+    "characters": 23,
+    "seconds": 0.115
+  },
+  {
+    "case": "theatre",
+    "mode": "configured",
+    "expected": "Th\u00e9\u00e2tre du PALAIS-ROYAL",
+    "observed": "Th\u00e9\u00e2tre du PaLAIS-Royal",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 23,
+    "seconds": 0.099
+  },
+  {
+    "case": "document",
+    "mode": "default",
+    "expected": "Region-based segmentation",
+    "observed": "Region-based segmentation",
+    "checks": {},
+    "errors": 0,
+    "characters": 25,
+    "seconds": 0.11
+  },
+  {
+    "case": "document",
+    "mode": "configured",
+    "expected": "Region-based segmentation",
+    "observed": "Region-based segmentation",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 25,
+    "seconds": 0.449
+  },
+  {
+    "case": "fine-print",
+    "mode": "default",
+    "expected": "Offer ends today",
+    "observed": "Otter endstoday",
+    "checks": {},
+    "errors": 3,
+    "characters": 16,
+    "seconds": 0.09
+  },
+  {
+    "case": "fine-print",
+    "mode": "configured",
+    "expected": "Offer ends today",
+    "observed": "Otfer endstoday",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 2,
+    "characters": 16,
+    "seconds": 0.596
+  },
+  {
+    "case": "low-contrast",
+    "mode": "default",
+    "expected": "Summer Sale",
+    "observed": "Summer Sale",
+    "checks": {},
+    "errors": 0,
+    "characters": 11,
+    "seconds": 0.1
+  },
+  {
+    "case": "low-contrast",
+    "mode": "configured",
+    "expected": "Summer Sale",
+    "observed": "Summer Sale",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "pass"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 11,
+    "seconds": 0.086
+  },
+  {
+    "case": "curved",
+    "mode": "default",
+    "expected": "Market Days",
+    "observed": "Market _ Days",
+    "checks": {},
+    "errors": 2,
+    "characters": 11,
+    "seconds": 0.135
+  },
+  {
+    "case": "curved",
+    "mode": "configured",
+    "expected": "Market Days",
+    "observed": "Market _ Days",
+    "checks": {
+      "positive": {
+        "found": true,
+        "status": "review_required"
+      },
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 2,
+    "characters": 11,
+    "seconds": 0.101
+  },
+  {
+    "case": "blank",
+    "mode": "default",
+    "expected": "",
+    "observed": "",
+    "checks": {},
+    "errors": 0,
+    "characters": 0,
+    "seconds": 0.067
+  },
+  {
+    "case": "blank",
+    "mode": "configured",
+    "expected": "",
+    "observed": "",
+    "checks": {
+      "negative": {
+        "found": false,
+        "status": "fail"
+      }
+    },
+    "errors": 0,
+    "characters": 0,
+    "seconds": 0.06
+  }
+]

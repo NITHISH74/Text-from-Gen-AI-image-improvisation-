@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 import json
+import math
+import os
 import re
-from collections.abc import Callable
-from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
@@ -27,14 +27,22 @@ class FlorenceAdapter(BaseVLM):
 
     model_name = "microsoft/Florence-2-base"
     _model_cache: Any = None
+    _cache_key: tuple | None = None
     _processor_cache: Any = None
     _device: str = "cpu"
 
     def load_model(self) -> None:
-        if FlorenceAdapter._model_cache is not None:
-            return
         if not self.real_vlm_enabled:
             self.load_error = "Real VLM execution is disabled."
+            return
+        self.load_error = ""
+        key = (
+            self.model_name,
+            self.model_cache_dir,
+            self.local_files_only,
+            os.getenv("TAGAN_FLORENCE_REVISION"),
+        )
+        if FlorenceAdapter._model_cache is not None and FlorenceAdapter._cache_key == key:
             return
         try:
             import torch
@@ -45,7 +53,7 @@ class FlorenceAdapter(BaseVLM):
 
         device = "cuda" if torch.cuda.is_available() else "cpu"
         dtype = torch.float16 if device == "cuda" else torch.float32
-        load_kwargs = _model_load_kwargs(self.model_cache_dir, self.local_files_only)
+        load_kwargs = _model_load_kwargs(self.model_cache_dir, self.local_files_only, key[-1])
         try:
             FlorenceAdapter._model_cache = AutoModelForCausalLM.from_pretrained(
                 self.model_name,
@@ -70,9 +78,11 @@ class FlorenceAdapter(BaseVLM):
         FlorenceAdapter._model_cache.eval()
         FlorenceAdapter._device = device
 
+        FlorenceAdapter._cache_key = key
+
     def analyze_image(self, image_path: str, prompt: str = "") -> ImageUnderstanding:
         self.load_model()
-        if FlorenceAdapter._model_cache and FlorenceAdapter._processor_cache:
+        if not self.load_error and FlorenceAdapter._model_cache and FlorenceAdapter._processor_cache:
             try:
                 caption = _run_florence_caption(
                     FlorenceAdapter._model_cache,
@@ -82,7 +92,9 @@ class FlorenceAdapter(BaseVLM):
                 )
                 return _understanding_from_model_text(image_path, prompt, caption)
             except Exception as exc:
-                self.load_error = f"Florence-2 inference failed; using heuristic fallback. Details: {exc}"
+                self.load_error = (
+                    f"Florence-2 inference failed; using heuristic fallback. Details: {exc}"
+                )
                 return _heuristic_understanding(image_path, prompt)
         return _heuristic_understanding(image_path, prompt)
 
@@ -92,13 +104,21 @@ class QwenVLAdapter(BaseVLM):
 
     model_name = "Qwen/Qwen2.5-VL-7B-Instruct"
     _model_cache: Any = None
+    _cache_key: tuple | None = None
     _processor_cache: Any = None
 
     def load_model(self) -> None:
-        if QwenVLAdapter._model_cache is not None:
-            return
         if not self.real_vlm_enabled:
             self.load_error = "Real VLM execution is disabled."
+            return
+        self.load_error = ""
+        key = (
+            self.model_name,
+            self.model_cache_dir,
+            self.local_files_only,
+            os.getenv("TAGAN_QWEN_REVISION"),
+        )
+        if QwenVLAdapter._model_cache is not None and QwenVLAdapter._cache_key == key:
             return
         try:
             import torch
@@ -110,7 +130,7 @@ class QwenVLAdapter(BaseVLM):
         model_kwargs: dict[str, Any] = {
             "torch_dtype": "auto",
             "trust_remote_code": True,
-            **_model_load_kwargs(self.model_cache_dir, self.local_files_only),
+            **_model_load_kwargs(self.model_cache_dir, self.local_files_only, key[-1]),
         }
         if torch.cuda.is_available():
             model_kwargs["device_map"] = "auto"
@@ -135,7 +155,7 @@ class QwenVLAdapter(BaseVLM):
         try:
             QwenVLAdapter._processor_cache = AutoProcessor.from_pretrained(
                 self.model_name,
-                **_model_load_kwargs(self.model_cache_dir, self.local_files_only),
+                **_model_load_kwargs(self.model_cache_dir, self.local_files_only, key[-1]),
             )
         except Exception as exc:
             self.load_error = (
@@ -144,10 +164,13 @@ class QwenVLAdapter(BaseVLM):
             )
             QwenVLAdapter._model_cache = None
             QwenVLAdapter._processor_cache = None
+            return
+
+        QwenVLAdapter._cache_key = key
 
     def analyze_image(self, image_path: str, prompt: str = "") -> ImageUnderstanding:
         self.load_model()
-        if QwenVLAdapter._model_cache and QwenVLAdapter._processor_cache:
+        if not self.load_error and QwenVLAdapter._model_cache and QwenVLAdapter._processor_cache:
             try:
                 output = _run_qwen_analysis(
                     QwenVLAdapter._model_cache,
@@ -157,7 +180,9 @@ class QwenVLAdapter(BaseVLM):
                 )
                 return _understanding_from_model_text(image_path, prompt, output)
             except Exception as exc:
-                self.load_error = f"Qwen2.5-VL inference failed; using heuristic fallback. Details: {exc}"
+                self.load_error = (
+                    f"Qwen2.5-VL inference failed; using heuristic fallback. Details: {exc}"
+                )
                 return _heuristic_understanding(image_path, prompt)
         return _heuristic_understanding(image_path, prompt)
 
@@ -227,9 +252,9 @@ class VLMManager:
         adapter = self.get_adapter(adapter_name)
         understanding = adapter.analyze_image(image_path, prompt)
         self.last_error = getattr(adapter, "load_error", "")
+        from tagan.vlm.layout_validator import LayoutValidator
         from tagan.vlm.object_validator import ObjectValidator
         from tagan.vlm.prompt_alignment import PromptAlignmentValidator
-        from tagan.vlm.layout_validator import LayoutValidator
         from tagan.vlm.scene_validator import SceneValidator
 
         prompt_result = PromptAlignmentValidator().validate(prompt, understanding)
@@ -263,18 +288,53 @@ class VLMManager:
             "fallback_used": fallback_used,
         }
 
-    def merge_ocr_with_vlm(self, ocr_result: OCRResult, vlm_analysis: VLMAnalysis) -> OCRResult:
+    def merge_ocr_with_vlm(
+        self,
+        ocr_result: OCRResult,
+        vlm_analysis: VLMAnalysis,
+        *,
+        verification: OCRResult | None = None,
+    ) -> OCRResult:
         """Merge OCR text with VLM text regions using normalized deduplication."""
 
         existing = {_normalize_text(entry["text"]) for entry in ocr_result.extracted_text}
         merged: list[ExtractedText] = list(ocr_result.extracted_text)
-        for region in vlm_analysis.get("text_regions", []):
-            text = region.get("content", "").strip()
+        regions = list(vlm_analysis.get("text_regions", []))
+        # Florence emits quoted lettering in prose. Only use it with pixel evidence.
+        if verification is not None:
+            for phrase in re.findall(
+                r'["\u201c]([^"\u201d]{2,160})["\u201d]', vlm_analysis.get("caption", "")
+            ):
+                regions.append({"content": phrase, "confidence": 0.65})
+        for region in regions:
+            text = str(region.get("content", "")).strip()
             key = _normalize_text(text)
-            if not text or not key or key in existing:
+            if len(key) < 2 or key in existing:
                 continue
+            confidence = _confidence(region.get("confidence"))
+            if confidence < 0.55:
+                continue
+            if verification is None:
+                # Unlocalized legacy suggestions must never authorize a pixel edit.
+                merged.append({"text": text, "confidence": confidence, "bbox": []})
+            else:
+                proof = next(
+                    (
+                        e
+                        for e in verification.extracted_text
+                        if e.get("bbox")
+                        and e["confidence"] >= 0.65
+                        and " ".join(e["text"].casefold().split()) == " ".join(text.casefold().split())
+                    ),
+                    None,
+                )
+                if proof is None:
+                    continue
+                # Never stack a second reading on a conflicting localized detection.
+                if any(_intersects(proof["bbox"], e.get("bbox", [])) for e in merged):
+                    continue
+                merged.append({**proof, "confidence": min(proof["confidence"], confidence)})
             existing.add(key)
-            merged.append({"text": text, "confidence": region.get("confidence", 0.65), "bbox": []})
         confidences = [entry["confidence"] for entry in merged]
         average = sum(confidences) / len(confidences) if confidences else 0.0
         return OCRResult(
@@ -287,8 +347,35 @@ class VLMManager:
         )
 
 
-def _model_load_kwargs(model_cache_dir: str | None, local_files_only: bool) -> dict[str, Any]:
+def _confidence(value) -> float:
+    if isinstance(value, str) and value.casefold() in {"low", "medium", "high"}:
+        return {"low": 0.25, "medium": 0.5, "high": 0.8}[value.casefold()]
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return 0.0
+    if not math.isfinite(number) or not 0 <= number <= 100:
+        return 0.0
+    return number / 100 if number > 1 else number
+
+
+def _intersects(a, b):
+    if not a or not b:
+        return False
+    return all(
+        max(p[i] for p in a) > min(p[i] for p in b) and max(p[i] for p in b) > min(p[i] for p in a)
+        for i in (0, 1)
+    )
+
+
+def _model_load_kwargs(
+    model_cache_dir: str | None, local_files_only: bool, revision: str | None = None
+) -> dict[str, Any]:
     kwargs: dict[str, Any] = {"local_files_only": local_files_only}
+    if revision is not None:
+        if not re.fullmatch(r"[a-fA-F0-9]{40}", revision):
+            raise ValueError("A pinned model revision must be a full 40-character commit ID")
+        kwargs["revision"] = revision
     if model_cache_dir:
         kwargs["cache_dir"] = model_cache_dir
     return kwargs
@@ -316,7 +403,9 @@ def _heuristic_understanding(image_path: str, prompt: str, *, caption: str = "")
     understanding["objects"] = objects
     understanding["scene"] = _scene_from_prompt(prompt)
     understanding["layout"] = {
-        "title_position": "top" if any(term in prompt_lower for term in ("poster", "banner", "headline")) else "unknown",
+        "title_position": "top"
+        if any(term in prompt_lower for term in ("poster", "banner", "headline"))
+        else "unknown",
         "text_density": 0.4 if "dense" not in prompt_lower else 0.8,
         "visual_balance": 0.75,
         "disclaimer_placement": "unknown",
@@ -380,7 +469,8 @@ def _run_qwen_analysis(model: Any, processor: Any, image_path: str, prompt: str)
     inputs = inputs.to(target_device)
     generated_ids = model.generate(**inputs, max_new_tokens=384, do_sample=False)
     generated_ids_trimmed = [
-        output_ids[len(input_ids) :] for input_ids, output_ids in zip(inputs.input_ids, generated_ids, strict=False)
+        output_ids[len(input_ids) :]
+        for input_ids, output_ids in zip(inputs.input_ids, generated_ids, strict=False)
     ]
     return processor.batch_decode(
         generated_ids_trimmed,
@@ -432,10 +522,7 @@ def _coerce_text_regions(value: list[Any]) -> list[dict[str, Any]]:
         content = str(item.get("content", "")).strip()
         if not content:
             continue
-        try:
-            confidence = float(item.get("confidence", 0.65))
-        except (TypeError, ValueError):
-            confidence = 0.65
+        confidence = _confidence(item.get("confidence", 0.65))
         regions.append(
             {
                 "content": content,

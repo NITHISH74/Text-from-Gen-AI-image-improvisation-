@@ -1,0 +1,81 @@
+{
+  "baseline": {
+    "images": 240,
+    "statuses": {
+      "fail": 88,
+      "review_required": 152
+    },
+    "uncertain": 36,
+    "empty_reads": 10,
+    "exact_target_reads": 52,
+    "true_alert": 37,
+    "false_alert": 27,
+    "missed_problem": 33,
+    "correct_clear": 107,
+    "accuracy": 0.7058823529411765,
+    "precision": 0.578125,
+    "recall": 0.5285714285714286,
+    "standard": {
+      "images": 16,
+      "better": 2,
+      "worse": 12,
+      "same": 2,
+      "score_increased": 14,
+      "outside_reported_boxes": 0,
+      "median_percent_changed": 8.695287459935898,
+      "unchanged_images": 1
+    },
+    "inpaint": {
+      "images": 16,
+      "better": 2,
+      "worse": 12,
+      "same": 2,
+      "score_increased": 13,
+      "outside_reported_boxes": 0,
+      "median_percent_changed": 9.855393629807692,
+      "unchanged_images": 1
+    }
+  },
+  "after": {
+    "images": 240,
+    "statuses": {
+      "fail": 88,
+      "review_required": 152
+    },
+    "uncertain": 36,
+    "empty_reads": 10,
+    "exact_target_reads": 52,
+    "true_alert": 37,
+    "false_alert": 27,
+    "missed_problem": 33,
+    "correct_clear": 107,
+    "accuracy": 0.7058823529411765,
+    "precision": 0.578125,
+    "recall": 0.5285714285714286,
+    "standard": {
+      "images": 16,
+      "better": 0,
+      "worse": 0,
+      "same": 16,
+      "score_increased": 0,
+      "outside_reported_boxes": 0,
+      "median_percent_changed": 0.0,
+      "unchanged_images": 16
+    },
+    "inpaint": {
+      "images": 16,
+      "better": 0,
+      "worse": 0,
+      "same": 16,
+      "score_increased": 0,
+      "outside_reported_boxes": 0,
+      "median_percent_changed": 0.0,
+      "unchanged_images": 16
+    }
+  },
+  "screen": {
+    "unchanged": 238,
+    "rolled_back": 1,
+    "accepted": 1
+  }
+}

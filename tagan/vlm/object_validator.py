@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import re
 
 from tagan.vlm.schemas import ImageUnderstanding, ValidationScore, VLMIssue, VLMSuggestion
 

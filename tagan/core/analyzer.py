@@ -2,13 +2,13 @@
 
 from __future__ import annotations
 
-from tagan.policy import PolicyValidator
-from tagan.policy.report_builder import ReportBuilder
 from tagan.core.fallback import fallback_suggestion, should_route_to_vlm
 from tagan.core.ocr import extract_text
 from tagan.core.scoring import calculate_scores, determine_status
 from tagan.core.validator import validate_creative_text
 from tagan.core.visual_quality import analyze_visual_quality
+from tagan.policy import PolicyValidator
+from tagan.policy.report_builder import ReportBuilder
 from tagan.schemas.report_schema import CreativeReport, RuntimeMetadata, empty_report
 from tagan.utils.image_loader import load_image
 
@@ -23,6 +23,9 @@ def analyze_creative(
     real_vlm_enabled: bool | None = False,
     model_cache_dir: str | None = None,
     include_runtime: bool = False,
+    languages: list[str] | None = None,
+    small_text: bool = False,
+    _source_vlm: list[dict] | None = None,
     runtime_metadata: RuntimeMetadata | None = None,
 ) -> CreativeReport:
     """Analyze an AI-generated creative image and return a QA report.
@@ -36,7 +39,10 @@ def analyze_creative(
     report = empty_report(str(loaded_image.path), prompt)
     runtime = dict(runtime_metadata or _default_runtime_metadata(enable_vlm_fallback, vlm_adapter))
 
-    ocr_result = extract_text(str(loaded_image.path))
+    if languages or small_text:
+        ocr_result = extract_text(str(loaded_image.path), languages=languages, small_text=small_text)
+    else:
+        ocr_result = extract_text(str(loaded_image.path))
     if enable_vlm_fallback:
         from tagan.vlm.vlm_manager import VLMManager
 
@@ -51,12 +57,20 @@ def analyze_creative(
 
     if vlm_manager is not None and vlm_manager.should_use_vlm(ocr_result):
         vlm_analysis = vlm_manager.analyze(str(loaded_image.path), prompt, fallback_used=True)
+        if _source_vlm is not None and (not vlm_manager.last_error or real_vlm_enabled is False):
+            # Only the routing flag differs for the planner on this same input.
+            _source_vlm.append({**vlm_analysis, "fallback_used": False})
         if vlm_manager.last_error and real_vlm_enabled:
             runtime["selected_mode"] = "core"
             runtime["vlm_enabled"] = False
             runtime["adapter"] = "heuristic"
             runtime["fallback_reason"] = vlm_manager.last_error
-        ocr_result = vlm_manager.merge_ocr_with_vlm(ocr_result, vlm_analysis)
+        verification = ocr_result
+        if not vlm_manager.last_error and real_vlm_enabled is not False:
+            verification = extract_text(
+                str(loaded_image.path), languages=languages, small_text=not small_text
+            )
+        ocr_result = vlm_manager.merge_ocr_with_vlm(ocr_result, vlm_analysis, verification=verification)
 
     validation = validate_creative_text(
         prompt=prompt,
